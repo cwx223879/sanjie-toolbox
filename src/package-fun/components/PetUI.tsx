@@ -83,7 +83,13 @@ export function SkillGrid(props: {
           key={`${name}-${index}`}
           name={name}
           mood={props.mood && props.mood.name === name ? props.mood.type : undefined}
-          onRemove={props.onRemove ? () => props.onRemove?.(name) : undefined}
+          onRemove={
+            props.onRemove
+              ? () => {
+                  if (props.onRemove) props.onRemove(name)
+                }
+              : undefined
+          }
         />
       ))}
       {Array.from({ length: fill }).map((_, index) =>
@@ -114,7 +120,8 @@ export function PetPicker(props: {
   allowTypes?: string[]
 }) {
   const allTypes = ['普通', '稀有', '神兽', '泡泡灵仙']
-  const types = ['全部'].concat(props.allowTypes ? allTypes.filter((item) => props.allowTypes?.includes(item)) : allTypes)
+  const allowed = props.allowTypes
+  const types = ['全部'].concat(allowed ? allTypes.filter((item) => allowed.includes(item)) : allTypes)
   const [keyword, setKeyword] = useState('')
   const [type, setType] = useState('全部')
 

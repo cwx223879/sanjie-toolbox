@@ -6,9 +6,9 @@ import './app.scss'
 
 function App({ children }: PropsWithChildren<any>) {
   useLaunch(() => {
-    const cloud = (globalThis as any).wx?.cloud
-    if (cloud) {
-      cloud.init({ env: CLOUD_ENV, traceUser: true })
+    const wx = (globalThis as any).wx
+    if (wx && wx.cloud) {
+      wx.cloud.init({ env: CLOUD_ENV, traceUser: true })
     }
   })
 

@@ -19,7 +19,8 @@ export interface QuizSearchResult {
 }
 
 function cloudApi() {
-  const cloud = (globalThis as any).wx?.cloud
+  const wx = (globalThis as any).wx
+  const cloud = wx && wx.cloud
   return cloud && typeof cloud.callFunction === 'function' ? cloud : null
 }
 

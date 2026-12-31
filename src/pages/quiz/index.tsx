@@ -158,7 +158,7 @@ export default function QuizPage() {
     const resolve = privacyResolveRef.current
     privacyResolveRef.current = null
     setPrivacyVisible(false)
-    resolve?.(agree ? { buttonId: 'agree-btn', event: 'agree' } : { event: 'disagree' })
+    if (resolve) resolve(agree ? { buttonId: 'agree-btn', event: 'agree' } : { event: 'disagree' })
     if (!agree) Taro.showToast({ title: '未同意隐私协议，无法识别截图', icon: 'none' })
   }
 
