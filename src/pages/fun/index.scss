@@ -1,0 +1,72 @@
+@import '../../styles/theme.scss';
+
+/* 娱乐首页：入口与说明，具体模拟在 package-fun 分包 */
+.fun-page {
+  padding-bottom: 120px;
+}
+
+.fun-entries {
+  display: flex;
+  flex-direction: column;
+}
+
+.fun-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $s-16;
+  padding: $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.fun-entry__main {
+  flex: 1;
+  min-width: 0;
+  padding-right: $s-16;
+}
+
+.fun-entry__title {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.fun-entry__sub {
+  display: block;
+  margin-top: $s-8;
+  color: $muted;
+  font-size: 24px;
+  line-height: 1.6;
+}
+
+.fun-entry__arrow {
+  flex-shrink: 0;
+  color: $muted;
+  font-size: 34px;
+}
+
+/* 说明块 */
+.fun-note {
+  margin-top: $s-16;
+  padding: $s-20 $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface-muted;
+}
+
+.fun-note__title {
+  display: block;
+  margin-bottom: $s-8;
+  color: $brand;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.fun-note__line {
+  display: block;
+  margin-top: 6px;
+  color: $muted;
+  font-size: 23px;
+  line-height: 1.75;
+}

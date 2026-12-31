@@ -1,0 +1,17 @@
+{
+  "miniprogramRoot": "./dist",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "projectname": "sanjie-toolbox",
+  "description": "三界工具箱：答题器、玩法攻略速查、召唤兽打书合宠模拟",
+  "appid": "wx28aa6fb9c6cfa00a",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "enhance": false,
+    "compileHotReLoad": false,
+    "postcss": false,
+    "minified": false,
+    "__usePrivacyCheck__": true
+  },
+  "compileType": "miniprogram"
+}

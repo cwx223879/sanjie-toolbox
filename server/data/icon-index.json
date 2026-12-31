@@ -1,0 +1,2834 @@
+[
+  {
+    "name": "中医药理",
+    "file": "icons/fz_02_03_v2.png",
+    "group": "辅助技能",
+    "hash": "178cc96b3753d5a2"
+  },
+  {
+    "name": "健身术",
+    "file": "icons/fz_01_06_v2.png",
+    "group": "辅助技能",
+    "hash": "2fcfd4b3d2d6f393"
+  },
+  {
+    "name": "养生之道",
+    "file": "icons/fz_01_07_v2.png",
+    "group": "辅助技能",
+    "hash": "2b92cdd5d5d2a995"
+  },
+  {
+    "name": "冥想",
+    "file": "icons/fz_01_10_v2.png",
+    "group": "辅助技能",
+    "hash": "337165655559d337"
+  },
+  {
+    "name": "巧匠之术",
+    "file": "icons/fz_02_05_v2.png",
+    "group": "辅助技能",
+    "hash": "47cccc66657256c6"
+  },
+  {
+    "name": "强壮",
+    "file": "icons/fz_01_02_v2.png",
+    "group": "辅助技能",
+    "hash": "6dc191d66469e3a0"
+  },
+  {
+    "name": "强身术",
+    "file": "icons/fz_02_02_v2.png",
+    "group": "辅助技能",
+    "hash": "2b56d66971c6ce11"
+  },
+  {
+    "name": "打造技巧",
+    "file": "icons/fz_01_05_v2.png",
+    "group": "辅助技能",
+    "hash": "173161244ed1d32e"
+  },
+  {
+    "name": "暗器技巧",
+    "file": "icons/fz_01_09_v2.png",
+    "group": "辅助技能",
+    "hash": "130d193363435733"
+  },
+  {
+    "name": "灵石技巧",
+    "file": "icons/fz_02_04_v2.png",
+    "group": "辅助技能",
+    "hash": "3371c46d8a962432"
+  },
+  {
+    "name": "炼金术",
+    "file": "icons/fz_01_03_v2.png",
+    "group": "辅助技能",
+    "hash": "1769dad4a4dad9a6"
+  },
+  {
+    "name": "烹饪技巧",
+    "file": "icons/fz_01_01_v2.png",
+    "group": "辅助技能",
+    "hash": "1f3331654d79239e"
+  },
+  {
+    "name": "熔炼技巧",
+    "file": "icons/fz_02_06_v2.png",
+    "group": "辅助技能",
+    "hash": "afc687b2da8ea6ca"
+  },
+  {
+    "name": "裁缝技巧",
+    "file": "icons/fz_01_04_v2.png",
+    "group": "辅助技能",
+    "hash": "27331396661a3102"
+  },
+  {
+    "name": "追捕技巧",
+    "file": "icons/fz_02_01_v2.png",
+    "group": "辅助技能",
+    "hash": "0f4bd4b6b6c93292"
+  },
+  {
+    "name": "神速",
+    "file": "icons/fz_02_07_v2.png",
+    "group": "辅助技能",
+    "hash": "174b4de565cc9d23"
+  },
+  {
+    "name": "淬灵之术",
+    "file": "icons/fz_02_08.png",
+    "group": "辅助技能",
+    "hash": "317971312d4daba4"
+  },
+  {
+    "name": "万木凋枯",
+    "file": "icons/wdd_01_10_v2.png",
+    "group": "无底洞",
+    "hash": "332b6b0d24240c8a"
+  },
+  {
+    "name": "元阳护体",
+    "file": "icons/wdd_02_02_v2.png",
+    "group": "无底洞",
+    "hash": "973379b5ece9b6b8"
+  },
+  {
+    "name": "地冥妙法",
+    "file": "icons/wdd_01_03.png",
+    "group": "无底洞",
+    "hash": "a299b8a8eed2aa92"
+  },
+  {
+    "name": "地涌金莲",
+    "file": "icons/wdd_01_09_v2.png",
+    "group": "无底洞",
+    "hash": "8f3771cd555592a8"
+  },
+  {
+    "name": "夺命咒",
+    "file": "icons/wdd_01_01_v2.png",
+    "group": "无底洞",
+    "hash": "2f273b6d6b3b2fac"
+  },
+  {
+    "name": "夺魄令",
+    "file": "icons/wdd_01_02_v2.png",
+    "group": "无底洞",
+    "hash": "af517349697356a8"
+  },
+  {
+    "name": "惊魂掌",
+    "file": "icons/wdd_01_04_v2.png",
+    "group": "无底洞",
+    "hash": "17312b37116d31b8"
+  },
+  {
+    "name": "摧心术",
+    "file": "icons/wdd_01_05_v2.png",
+    "group": "无底洞",
+    "hash": "3305296dedab89bc"
+  },
+  {
+    "name": "明光宝烛",
+    "file": "icons/wdd_01_06_v2.png",
+    "group": "无底洞",
+    "hash": "1773733733332894"
+  },
+  {
+    "name": "枯骨心法",
+    "file": "icons/wdd_01_10.png",
+    "group": "无底洞",
+    "hash": "92acacbce2caeaba"
+  },
+  {
+    "name": "混元神功",
+    "file": "icons/wdd_02_01.png",
+    "group": "无底洞",
+    "hash": "9db3b3d1b2aafa98"
+  },
+  {
+    "name": "煞气诀",
+    "file": "icons/wdd_01_03_v2.png",
+    "group": "无底洞",
+    "hash": "9b276646cd999ea6"
+  },
+  {
+    "name": "燃灯灵宝",
+    "file": "icons/wdd_02_03.png",
+    "group": "无底洞",
+    "hash": "8fb1edd4d2eeaab2"
+  },
+  {
+    "name": "秘影迷踪",
+    "file": "icons/wdd_02_04.png",
+    "group": "无底洞",
+    "hash": "8bbba6b38ae6d2a8"
+  },
+  {
+    "name": "移魂化骨",
+    "file": "icons/wdd_01_08_v2.png",
+    "group": "无底洞",
+    "hash": "9f3333e9554529b0"
+  },
+  {
+    "name": "遁地术",
+    "file": "icons/wdd_02_01_v2.png",
+    "group": "无底洞",
+    "hash": "bf636363649573ac"
+  },
+  {
+    "name": "金身舍利",
+    "file": "icons/wdd_01_07_v2.png",
+    "group": "无底洞",
+    "hash": "9f3333293369e9ac"
+  },
+  {
+    "name": "阴风绝章",
+    "file": "icons/wdd_02_08.png",
+    "group": "无底洞",
+    "hash": "c2bdfcf8b09cdca6"
+  },
+  {
+    "name": "鬼蛊灵蕴",
+    "file": "icons/wdd_02_09.png",
+    "group": "无底洞",
+    "hash": "ccb3b6b0e2e6c6da"
+  },
+  {
+    "name": "乘风破浪",
+    "file": "icons/lg_01_01_v2.png",
+    "group": "龙宫",
+    "hash": "95b797ab9ba7afab"
+  },
+  {
+    "name": "九龙诀",
+    "file": "icons/lg_01_02.png",
+    "group": "龙宫",
+    "hash": "a3a5f5f5f5e9adb2"
+  },
+  {
+    "name": "二龙戏珠",
+    "file": "icons/lg_01_02_v2.png",
+    "group": "龙宫",
+    "hash": "1355ce964d29294e"
+  },
+  {
+    "name": "呼风唤雨",
+    "file": "icons/lg_01_04.png",
+    "group": "龙宫",
+    "hash": "b6eae8c8ea9286ba"
+  },
+  {
+    "name": "水遁",
+    "file": "icons/lg_01_03_v2.png",
+    "group": "龙宫",
+    "hash": "93c78d19136797b5"
+  },
+  {
+    "name": "清心",
+    "file": "icons/lg_01_04_v2.png",
+    "group": "龙宫",
+    "hash": "e9697169f1d4b185"
+  },
+  {
+    "name": "游龙术",
+    "file": "icons/lg_01_07.png",
+    "group": "龙宫",
+    "hash": "b7e3e4d9f999a496"
+  },
+  {
+    "name": "破浪诀",
+    "file": "icons/lg_01_08.png",
+    "group": "龙宫",
+    "hash": "a6cdcdcdd5d4ccb2"
+  },
+  {
+    "name": "神龙摆尾",
+    "file": "icons/lg_01_05_v2.png",
+    "group": "龙宫",
+    "hash": "2f63132db711c5be"
+  },
+  {
+    "name": "解封",
+    "file": "icons/lg_02_02_v2.png",
+    "group": "龙宫",
+    "hash": "d3e2cccececee896"
+  },
+  {
+    "name": "逆鳞",
+    "file": "icons/lg_02_01_v2.png",
+    "group": "龙宫",
+    "hash": "050d3979cd9d39e5"
+  },
+  {
+    "name": "逆鳞1",
+    "file": "icons/lg_02_02.png",
+    "group": "龙宫",
+    "hash": "87ede8f8f1f396b2"
+  },
+  {
+    "name": "龙卷雨击",
+    "file": "icons/lg_01_06_v2.png",
+    "group": "龙宫",
+    "hash": "459b47af55ab5529"
+  },
+  {
+    "name": "龙吟",
+    "file": "icons/lg_01_07_v2.png",
+    "group": "龙宫",
+    "hash": "4f5571b2d4711b11"
+  },
+  {
+    "name": "龙啸九天",
+    "file": "icons/lg_01_08_v2.png",
+    "group": "龙宫",
+    "hash": "b7b6b6b69292b6a6"
+  },
+  {
+    "name": "龙腾",
+    "file": "icons/lg_01_09_v2.png",
+    "group": "龙宫",
+    "hash": "973333c6c6ad8c9e"
+  },
+  {
+    "name": "龙腾1",
+    "file": "icons/lg_02_07.png",
+    "group": "龙宫",
+    "hash": "8fb393c2e68d8c9a"
+  },
+  {
+    "name": "龙附",
+    "file": "icons/lg_01_10_v2.png",
+    "group": "龙宫",
+    "hash": "333371555171730f"
+  },
+  {
+    "name": "龙附1",
+    "file": "icons/lg_02_09.png",
+    "group": "龙宫",
+    "hash": "92b3b3d4f0f2b28e"
+  },
+  {
+    "name": "三昧真火",
+    "file": "icons/mwz_01_01_v2.png",
+    "group": "魔王寨",
+    "hash": "257371ed71599ab6"
+  },
+  {
+    "name": "摇头摆尾",
+    "file": "icons/mwz_01_02_v2.png",
+    "group": "魔王寨",
+    "hash": "2f634f4766787326"
+  },
+  {
+    "name": "无敌牛妖",
+    "file": "icons/mwz_01_03.png",
+    "group": "魔王寨",
+    "hash": "a2ce96e8d0d4aaae"
+  },
+  {
+    "name": "无敌牛虱",
+    "file": "icons/mwz_01_03_v2.png",
+    "group": "魔王寨",
+    "hash": "4d96b2e8f0d4494f"
+  },
+  {
+    "name": "火云术",
+    "file": "icons/mwz_01_05.png",
+    "group": "魔王寨",
+    "hash": "8a1334f6f2e89696"
+  },
+  {
+    "name": "火牛阵",
+    "file": "icons/mwz_01_06.png",
+    "group": "魔王寨",
+    "hash": "a793d3edf1d18fb3"
+  },
+  {
+    "name": "火甲术",
+    "file": "icons/mwz_01_05_v2.png",
+    "group": "魔王寨",
+    "hash": "27337555712b3356"
+  },
+  {
+    "name": "牛劲",
+    "file": "icons/mwz_01_06_v2.png",
+    "group": "魔王寨",
+    "hash": "275b0fa3f4706327"
+  },
+  {
+    "name": "牛屎遁",
+    "file": "icons/mwz_01_07_v2.png",
+    "group": "魔王寨",
+    "hash": "2b54c4d4d4d6de22"
+  },
+  {
+    "name": "牛虱阵",
+    "file": "icons/mwz_01_10.png",
+    "group": "魔王寨",
+    "hash": "96b2ccccccccd2b2"
+  },
+  {
+    "name": "牛逼神功",
+    "file": "icons/mwz_02_01.png",
+    "group": "魔王寨",
+    "hash": "abd6d6ccea96ea96"
+  },
+  {
+    "name": "裂石步",
+    "file": "icons/mwz_02_02.png",
+    "group": "魔王寨",
+    "hash": "93edf9f191bad6b2"
+  },
+  {
+    "name": "踏山裂石",
+    "file": "icons/mwz_01_08_v2.png",
+    "group": "魔王寨",
+    "hash": "47d975647171d999"
+  },
+  {
+    "name": "震天诀",
+    "file": "icons/mwz_02_04.png",
+    "group": "魔王寨",
+    "hash": "a39ac4cc98eaca92"
+  },
+  {
+    "name": "飞砂走石",
+    "file": "icons/mwz_01_09_v2.png",
+    "group": "魔王寨",
+    "hash": "2543544565b3d295"
+  },
+  {
+    "name": "魔王护持",
+    "file": "icons/mwz_01_10_v2.png",
+    "group": "魔王寨",
+    "hash": "3171557171333129"
+  },
+  {
+    "name": "为官之道",
+    "file": "icons/dtgf_01_01.png",
+    "group": "大唐官府",
+    "hash": "a2d6d6d4e8d6b69a"
+  },
+  {
+    "name": "兵器谱",
+    "file": "icons/dtgf_01_01_v2.png",
+    "group": "大唐官府",
+    "hash": "4392d4b2b29296cc"
+  },
+  {
+    "name": "十方无敌",
+    "file": "icons/dtgf_01_03.png",
+    "group": "大唐官府",
+    "hash": "9633c8d0b2d8b2aa"
+  },
+  {
+    "name": "千里神行",
+    "file": "icons/dtgf_01_02_v2.png",
+    "group": "大唐官府",
+    "hash": "6b1f9fc66ed35b2e"
+  },
+  {
+    "name": "反间之计",
+    "file": "icons/dtgf_01_03_v2.png",
+    "group": "大唐官府",
+    "hash": "034fcd944d4dcd33"
+  },
+  {
+    "name": "后发制人",
+    "file": "icons/dtgf_01_04_v2.png",
+    "group": "大唐官府",
+    "hash": "a3a3ddc5c5ddb3a3"
+  },
+  {
+    "name": "嗜血",
+    "file": "icons/dtgf_01_05_v2.png",
+    "group": "大唐官府",
+    "hash": "87550fb2ba8f93b2"
+  },
+  {
+    "name": "安神诀",
+    "file": "icons/dtgf_01_06_v2.png",
+    "group": "大唐官府",
+    "hash": "3333716933336b48"
+  },
+  {
+    "name": "文韬武略",
+    "file": "icons/dtgf_01_09.png",
+    "group": "大唐官府",
+    "hash": "b3c7d6dec6d69eb2"
+  },
+  {
+    "name": "斩龙诀",
+    "file": "icons/dtgf_01_07_v2.png",
+    "group": "大唐官府",
+    "hash": "87e27e5fd13fa6ba"
+  },
+  {
+    "name": "无双一击",
+    "file": "icons/dtgf_02_01.png",
+    "group": "大唐官府",
+    "hash": "97bbd4d4d6dad6ae"
+  },
+  {
+    "name": "杀气诀",
+    "file": "icons/dtgf_01_08_v2.png",
+    "group": "大唐官府",
+    "hash": "35d9c9a39bad26b2"
+  },
+  {
+    "name": "横扫千军",
+    "file": "icons/dtgf_01_09_v2.png",
+    "group": "大唐官府",
+    "hash": "57daa5ab6ab5d4ca"
+  },
+  {
+    "name": "疾风步",
+    "file": "icons/dtgf_02_04.png",
+    "group": "大唐官府",
+    "hash": "9395d4d4f7e1e4ba"
+  },
+  {
+    "name": "破釜沉舟",
+    "file": "icons/dtgf_01_10_v2.png",
+    "group": "大唐官府",
+    "hash": "379fdb67734d5e52"
+  },
+  {
+    "name": "神兵鉴赏",
+    "file": "icons/dtgf_02_06.png",
+    "group": "大唐官府",
+    "hash": "93f5f4f0c8daba96"
+  },
+  {
+    "name": "紫薇之术",
+    "file": "icons/dtgf_02_07.png",
+    "group": "大唐官府",
+    "hash": "967369e9a8a8a8b6"
+  },
+  {
+    "name": "一苇渡江",
+    "file": "icons/hs_01_01_v2.png",
+    "group": "化生寺",
+    "hash": "1f6349c94c4d1348"
+  },
+  {
+    "name": "佛光普照",
+    "file": "icons/hs_01_02.png",
+    "group": "化生寺",
+    "hash": "b3b2e2f2f2da8a92"
+  },
+  {
+    "name": "佛法无边",
+    "file": "icons/hs_01_02_v2.png",
+    "group": "化生寺",
+    "hash": "1745757551515517"
+  },
+  {
+    "name": "佛门普渡",
+    "file": "icons/hs_01_03_v2.png",
+    "group": "化生寺",
+    "hash": "e2cc8c8e8e0a1396"
+  },
+  {
+    "name": "化瘀",
+    "file": "icons/hs_01_05.png",
+    "group": "化生寺",
+    "hash": "eacc96b2b2eaeaa2"
+  },
+  {
+    "name": "唧唧歪歪",
+    "file": "icons/hs_01_05_v2.png",
+    "group": "化生寺",
+    "hash": "6d09346c59b19db6"
+  },
+  {
+    "name": "大慈大悲",
+    "file": "icons/hs_01_07.png",
+    "group": "化生寺",
+    "hash": "b3ced4d6ccf2d6aa"
+  },
+  {
+    "name": "妙手回春",
+    "file": "icons/hs_01_06_v2.png",
+    "group": "化生寺",
+    "hash": "13337171714d69b4"
+  },
+  {
+    "name": "小乘佛法",
+    "file": "icons/hs_01_09.png",
+    "group": "化生寺",
+    "hash": "97edd6d2f2daa4b2"
+  },
+  {
+    "name": "我佛慈悲",
+    "file": "icons/hs_01_07_v2.png",
+    "group": "化生寺",
+    "hash": "55714d8e96d44d6c"
+  },
+  {
+    "name": "拈花妙指",
+    "file": "icons/hs_01_08_v2.png",
+    "group": "化生寺",
+    "hash": "270d6d79696973b1"
+  },
+  {
+    "name": "推拿",
+    "file": "icons/hs_01_09_v2.png",
+    "group": "化生寺",
+    "hash": "27646666a68ec894"
+  },
+  {
+    "name": "推气过宫",
+    "file": "icons/hs_01_10_v2.png",
+    "group": "化生寺",
+    "hash": "1d75757151594551"
+  },
+  {
+    "name": "救死扶伤",
+    "file": "icons/hs_01_04_v2.png",
+    "group": "化生寺",
+    "hash": "235f5c4deae8a86e"
+  },
+  {
+    "name": "正骨",
+    "file": "icons/hs_02_05.png",
+    "group": "化生寺",
+    "hash": "a68bceceaed0aa92"
+  },
+  {
+    "name": "活血",
+    "file": "icons/hs_02_01_v2.png",
+    "group": "化生寺",
+    "hash": "2f4bc745d298955a"
+  },
+  {
+    "name": "渡世步",
+    "file": "icons/hs_02_07.png",
+    "group": "化生寺",
+    "hash": "97aaaaaaaaeaccb2"
+  },
+  {
+    "name": "疗伤",
+    "file": "icons/hs_02_08.png",
+    "group": "化生寺",
+    "hash": "a62b4fcecec6aca6"
+  },
+  {
+    "name": "紫气东来",
+    "file": "icons/hs_02_02_v2.png",
+    "group": "化生寺",
+    "hash": "6349c5cd79333b1a"
+  },
+  {
+    "name": "舍生取义",
+    "file": "icons/hs_02_03_v2.png",
+    "group": "化生寺",
+    "hash": "4d1dada7636349d9"
+  },
+  {
+    "name": "解毒",
+    "file": "icons/hs_02_04_v2.png",
+    "group": "化生寺",
+    "hash": "4b63676363484a95"
+  },
+  {
+    "name": "诵经",
+    "file": "icons/hs_03_02.png",
+    "group": "化生寺",
+    "hash": "b3ccd4d4ced6d4a2"
+  },
+  {
+    "name": "达摩护体",
+    "file": "icons/hs_02_05_v2.png",
+    "group": "化生寺",
+    "hash": "3371717171f1cdb3"
+  },
+  {
+    "name": "金刚伏魔",
+    "file": "icons/hs_03_04.png",
+    "group": "化生寺",
+    "hash": "a7d7d2f0f1b28db2"
+  },
+  {
+    "name": "金刚护体",
+    "file": "icons/hs_02_06_v2.png",
+    "group": "化生寺",
+    "hash": "cbd3d3f95571694d"
+  },
+  {
+    "name": "金刚护法",
+    "file": "icons/hs_02_07_v2.png",
+    "group": "化生寺",
+    "hash": "03b39069696969cd"
+  },
+  {
+    "name": "针灸",
+    "file": "icons/hs_03_07.png",
+    "group": "化生寺",
+    "hash": "a6ac62f2e2b6b2b2"
+  },
+  {
+    "name": "岐黄之术",
+    "file": "icons/hs_03_08.png",
+    "group": "化生寺",
+    "hash": "b3c4e4a4e4ecbaa6"
+  },
+  {
+    "name": "韦陀护法",
+    "file": "icons/hs_02_08_v2.png",
+    "group": "化生寺",
+    "hash": "2d0d3475e933d4f9"
+  },
+  {
+    "name": "炽火流离",
+    "file": "icons/nbm_01_01_v2.png",
+    "group": "女魃墓",
+    "hash": "4f3333696b8b1bad"
+  },
+  {
+    "name": "极天炽焰",
+    "file": "icons/nbm_01_02_v2.png",
+    "group": "女魃墓",
+    "hash": "aed6ceb3b1ab92ce"
+  },
+  {
+    "name": "唤灵·魂火",
+    "file": "icons/nbm_01_03_v2.png",
+    "group": "女魃墓",
+    "hash": "a98e8a929da98a92"
+  },
+  {
+    "name": "唤魔堕羽",
+    "file": "icons/nbm_01_04.png",
+    "group": "女魃墓",
+    "hash": "9e9aced2e2d89aae"
+  },
+  {
+    "name": "幽影灵魄",
+    "file": "icons/nbm_01_05.png",
+    "group": "女魃墓",
+    "hash": "ca96f2c8e2e6bace"
+  },
+  {
+    "name": "魂兮归来",
+    "file": "icons/nbm_01_06_v2.png",
+    "group": "女魃墓",
+    "hash": "598da7b6869d9daf"
+  },
+  {
+    "name": "净世煊火",
+    "file": "icons/nbm_01_07.png",
+    "group": "女魃墓",
+    "hash": "bacec682a69aceae"
+  },
+  {
+    "name": "焚魔烈焰",
+    "file": "icons/nbm_01_08_v2.png",
+    "group": "女魃墓",
+    "hash": "49933561e9a9d1e5"
+  },
+  {
+    "name": "谜毒之缚",
+    "file": "icons/nbm_01_09.png",
+    "group": "女魃墓",
+    "hash": "528e8c8ece8ecee2"
+  },
+  {
+    "name": "诡蝠之刑",
+    "file": "icons/nbm_01_10_v2.png",
+    "group": "女魃墓",
+    "hash": "bf33e5a50b4b8faa"
+  },
+  {
+    "name": "怨怖之泣",
+    "file": "icons/nbm_02_01.png",
+    "group": "女魃墓",
+    "hash": "96ceced6d692aaa2"
+  },
+  {
+    "name": "誓血之祭",
+    "file": "icons/nbm_02_02_v2.png",
+    "group": "女魃墓",
+    "hash": "57daccccd4969ecc"
+  },
+  {
+    "name": "唤魔毒魅",
+    "file": "icons/nbm_02_03.png",
+    "group": "女魃墓",
+    "hash": "9aa6a4a4a0dad6e6"
+  },
+  {
+    "name": "唤灵焚魂",
+    "file": "icons/nbm_02_04.png",
+    "group": "女魃墓",
+    "hash": "92aea6b2b2b8b6a2"
+  },
+  {
+    "name": "天魔觉醒",
+    "file": "icons/nbm_02_05_v2.png",
+    "group": "女魃墓",
+    "hash": "357559f094b5b929"
+  },
+  {
+    "name": "当头一棒",
+    "file": "icons/hgs_01_01_v2.png",
+    "group": "花果山",
+    "hash": "4d3737735b2b53d1"
+  },
+  {
+    "name": "神针撼海",
+    "file": "icons/hgs_01_02_v2.png",
+    "group": "花果山",
+    "hash": "859b8f8ecc96b2b8"
+  },
+  {
+    "name": "杀威铁棒",
+    "file": "icons/hgs_01_03_v2.png",
+    "group": "花果山",
+    "hash": "4ba66d69b3e4edc2"
+  },
+  {
+    "name": "泼天乱棒",
+    "file": "icons/hgs_01_04_v2.png",
+    "group": "花果山",
+    "hash": "adb98b93b3ad8d86"
+  },
+  {
+    "name": "担山赶月",
+    "file": "icons/hgs_01_05_v2.png",
+    "group": "花果山",
+    "hash": "b7795d33333333aa"
+  },
+  {
+    "name": "铜头铁臂",
+    "file": "icons/hgs_01_06_v2.png",
+    "group": "花果山",
+    "hash": "5d333132d1f3f3e9"
+  },
+  {
+    "name": "呼子唤孙",
+    "file": "icons/hgs_01_07_v2.png",
+    "group": "花果山",
+    "hash": "451b3b39933b330b"
+  },
+  {
+    "name": "八戒上身",
+    "file": "icons/hgs_01_08_v2.png",
+    "group": "花果山",
+    "hash": "97ab69716cbaba8a"
+  },
+  {
+    "name": "无所遁形",
+    "file": "icons/hgs_01_09_v2.png",
+    "group": "花果山",
+    "hash": "2957d692931b4a4a"
+  },
+  {
+    "name": "除光息焰",
+    "file": "icons/hgs_01_10_v2.png",
+    "group": "花果山",
+    "hash": "4dd2c28eba9a8ac6"
+  },
+  {
+    "name": "九幽除名",
+    "file": "icons/hgs_02_01_v2.png",
+    "group": "花果山",
+    "hash": "134d4d73934a6a54"
+  },
+  {
+    "name": "移星换斗",
+    "file": "icons/hgs_02_02_v2.png",
+    "group": "花果山",
+    "hash": "933327239893a288"
+  },
+  {
+    "name": "云暗天昏",
+    "file": "icons/hgs_02_03_v2.png",
+    "group": "花果山",
+    "hash": "478d9bdc8bb1a6ca"
+  },
+  {
+    "name": "筋斗云",
+    "file": "icons/hgs_02_04_v2.png",
+    "group": "花果山",
+    "hash": "550f37735353435d"
+  },
+  {
+    "name": "威震灵霄",
+    "file": "icons/hgs_02_05_v2.png",
+    "group": "花果山",
+    "hash": "933d395a96a6eaa0"
+  },
+  {
+    "name": "气慑天军",
+    "file": "icons/hgs_02_06_v2.png",
+    "group": "花果山",
+    "hash": "cd8eaecdcda595cc"
+  },
+  {
+    "name": "天地洞明",
+    "file": "icons/hgs_02_07_v2.png",
+    "group": "花果山",
+    "hash": "3273714e96a4cc76"
+  },
+  {
+    "name": "三星灭魔",
+    "file": "icons/fcs_01_01_v2.png",
+    "group": "方寸山",
+    "hash": "377333694dcc4c4c"
+  },
+  {
+    "name": "乙木仙遁",
+    "file": "icons/fcs_01_02_v2.png",
+    "group": "方寸山",
+    "hash": "2fccca8ecad6f03e"
+  },
+  {
+    "name": "乾天罡气",
+    "file": "icons/fcs_01_03_v2.png",
+    "group": "方寸山",
+    "hash": "0f1333b67a62dcdc"
+  },
+  {
+    "name": "五雷咒",
+    "file": "icons/fcs_01_04_v2.png",
+    "group": "方寸山",
+    "hash": "1773694949697336"
+  },
+  {
+    "name": "催眠符",
+    "file": "icons/fcs_01_05_v2.png",
+    "group": "方寸山",
+    "hash": "f4dccca5b296ccf2"
+  },
+  {
+    "name": "兵解符",
+    "file": "icons/fcs_01_06_v2.png",
+    "group": "方寸山",
+    "hash": "5b2707cc2c3d3682"
+  },
+  {
+    "name": "凝神术",
+    "file": "icons/fcs_01_07_v2.png",
+    "group": "方寸山",
+    "hash": "8fce8c8e97558fb2"
+  },
+  {
+    "name": "分身术",
+    "file": "icons/fcs_01_08_v2.png",
+    "group": "方寸山",
+    "hash": "4bc9c9c5cba59792"
+  },
+  {
+    "name": "定身符",
+    "file": "icons/fcs_01_09_v2.png",
+    "group": "方寸山",
+    "hash": "4dced6ce96d6968e"
+  },
+  {
+    "name": "归元咒",
+    "file": "icons/fcs_01_10_v2.png",
+    "group": "方寸山",
+    "hash": "317171697131292a"
+  },
+  {
+    "name": "归元心法",
+    "file": "icons/fcs_02_01.png",
+    "group": "方寸山",
+    "hash": "96aaccd4d4eaceb2"
+  },
+  {
+    "name": "斜月步",
+    "file": "icons/fcs_02_02.png",
+    "group": "方寸山",
+    "hash": "97b1f4ededed9292"
+  },
+  {
+    "name": "碎甲符",
+    "file": "icons/fcs_02_02_v2.png",
+    "group": "方寸山",
+    "hash": "376969e961232b15"
+  },
+  {
+    "name": "碧龙灭法",
+    "file": "icons/fcs_02_04.png",
+    "group": "方寸山",
+    "hash": "97b3c9d9a6eef09a"
+  },
+  {
+    "name": "神兵护法",
+    "file": "icons/fcs_02_03_v2.png",
+    "group": "方寸山",
+    "hash": "999bb1f4ba694cd6"
+  },
+  {
+    "name": "神道无念",
+    "file": "icons/fcs_02_06.png",
+    "group": "方寸山",
+    "hash": "97adb2d6f1d2b1ac"
+  },
+  {
+    "name": "离魂符",
+    "file": "icons/fcs_02_04_v2.png",
+    "group": "方寸山",
+    "hash": "91b9c3c3c7d6dab8"
+  },
+  {
+    "name": "符之术",
+    "file": "icons/fcs_02_08.png",
+    "group": "方寸山",
+    "hash": "93aeecf0b2d2c8b2"
+  },
+  {
+    "name": "落雷符",
+    "file": "icons/fcs_02_05_v2.png",
+    "group": "方寸山",
+    "hash": "6d4c4161357131b3"
+  },
+  {
+    "name": "霹雳咒",
+    "file": "icons/fcs_02_10.png",
+    "group": "方寸山",
+    "hash": "9264d4d4d4ced0a2"
+  },
+  {
+    "name": "飞行符",
+    "file": "icons/fcs_02_06_v2.png",
+    "group": "方寸山",
+    "hash": "d9c584d84c544c72"
+  },
+  {
+    "name": "黄庭经",
+    "file": "icons/fcs_03_02.png",
+    "group": "方寸山",
+    "hash": "bfc7d5dad3d3b292"
+  },
+  {
+    "name": "变身",
+    "file": "icons/stl_01_01_v2.png",
+    "group": "狮驼岭",
+    "hash": "1773557133734948"
+  },
+  {
+    "name": "大鹏展翅",
+    "file": "icons/stl_01_02.png",
+    "group": "狮驼岭",
+    "hash": "93ab8eccecb0b2ae"
+  },
+  {
+    "name": "天魔解体",
+    "file": "icons/stl_01_02_v2.png",
+    "group": "狮驼岭",
+    "hash": "4bb5f16b49c1b1b2"
+  },
+  {
+    "name": "威慑",
+    "file": "icons/stl_01_03_v2.png",
+    "group": "狮驼岭",
+    "hash": "0d6d6d9cb4b49159"
+  },
+  {
+    "name": "定心术",
+    "file": "icons/stl_01_04_v2.png",
+    "group": "狮驼岭",
+    "hash": "0f336931317955b3"
+  },
+  {
+    "name": "振翅千里",
+    "file": "icons/stl_01_05_v2.png",
+    "group": "狮驼岭",
+    "hash": "3a71d9c94953c766"
+  },
+  {
+    "name": "极度疯狂",
+    "file": "icons/stl_01_06_v2.png",
+    "group": "狮驼岭",
+    "hash": "d339a8595b54d4a2"
+  },
+  {
+    "name": "狂兽决",
+    "file": "icons/stl_01_08.png",
+    "group": "狮驼岭",
+    "hash": "b3cdf1b1cdb9e486"
+  },
+  {
+    "name": "狮搏",
+    "file": "icons/stl_01_07_v2.png",
+    "group": "狮驼岭",
+    "hash": "57d58af2d6d533b3"
+  },
+  {
+    "name": "生死搏",
+    "file": "icons/stl_01_10.png",
+    "group": "狮驼岭",
+    "hash": "a7b9b1a9989898a6"
+  },
+  {
+    "name": "神力无穷",
+    "file": "icons/stl_01_08_v2.png",
+    "group": "狮驼岭",
+    "hash": "cd8e8aca8ccdcab0"
+  },
+  {
+    "name": "象形",
+    "file": "icons/stl_01_09_v2.png",
+    "group": "狮驼岭",
+    "hash": "2767479c9666382c"
+  },
+  {
+    "name": "连环击",
+    "file": "icons/stl_01_10_v2.png",
+    "group": "狮驼岭",
+    "hash": "73799ad218586262"
+  },
+  {
+    "name": "阴阳二气决",
+    "file": "icons/stl_02_04.png",
+    "group": "狮驼岭",
+    "hash": "9799d9e6a6b69daa"
+  },
+  {
+    "name": "驯兽决",
+    "file": "icons/stl_02_05.png",
+    "group": "狮驼岭",
+    "hash": "8fb39badb6a386d2"
+  },
+  {
+    "name": "魔兽反噬",
+    "file": "icons/stl_02_06.png",
+    "group": "狮驼岭",
+    "hash": "87b9b9c8d898b8b6"
+  },
+  {
+    "name": "魔兽啸天",
+    "file": "icons/stl_02_01_v2.png",
+    "group": "狮驼岭",
+    "hash": "0f174d4d49656416"
+  },
+  {
+    "name": "魔兽神功",
+    "file": "icons/stl_02_08.png",
+    "group": "狮驼岭",
+    "hash": "9673f2e2a2b2b2b6"
+  },
+  {
+    "name": "魔息术",
+    "file": "icons/stl_02_02_v2.png",
+    "group": "狮驼岭",
+    "hash": "8b9796969a1a361e"
+  },
+  {
+    "name": "鹰击",
+    "file": "icons/stl_02_03_v2.png",
+    "group": "狮驼岭",
+    "hash": "8b1a18d9e131b6a6"
+  },
+  {
+    "name": "一笑倾城",
+    "file": "icons/nec_01_01_v2.png",
+    "group": "女儿村",
+    "hash": "cfcbcfc5c7d3db8b"
+  },
+  {
+    "name": "似玉生香",
+    "file": "icons/nec_01_02_v2.png",
+    "group": "女儿村",
+    "hash": "1f63676d6bc34358"
+  },
+  {
+    "name": "倾国倾城",
+    "file": "icons/nec_01_03.png",
+    "group": "女儿村",
+    "hash": "86b2e2e2a6f2b29e"
+  },
+  {
+    "name": "如花解语",
+    "file": "icons/nec_01_03_v2.png",
+    "group": "女儿村",
+    "hash": "3773cd6973335313"
+  },
+  {
+    "name": "情天恨悔",
+    "file": "icons/nec_01_05.png",
+    "group": "女儿村",
+    "hash": "9a93939392d6f0ec"
+  },
+  {
+    "name": "楚楚可怜",
+    "file": "icons/nec_01_05_v2.png",
+    "group": "女儿村",
+    "hash": "0f6b74a4295f1e32"
+  },
+  {
+    "name": "毒经",
+    "file": "icons/nec_01_07.png",
+    "group": "女儿村",
+    "hash": "87e8d4d4d4d4aa92"
+  },
+  {
+    "name": "沉鱼落雁",
+    "file": "icons/nec_01_08.png",
+    "group": "女儿村",
+    "hash": "b393f4b2d6ccd692"
+  },
+  {
+    "name": "清歌妙舞",
+    "file": "icons/nec_01_09.png",
+    "group": "女儿村",
+    "hash": "978bb4dac8d5cab4"
+  },
+  {
+    "name": "漫天花雨",
+    "file": "icons/nec_01_10.png",
+    "group": "女儿村",
+    "hash": "a28fb3b1cecc93b6"
+  },
+  {
+    "name": "玉质冰肌",
+    "file": "icons/nec_02_01.png",
+    "group": "女儿村",
+    "hash": "97a9ccd6d6d48cb2"
+  },
+  {
+    "name": "百毒不侵",
+    "file": "icons/nec_01_07_v2.png",
+    "group": "女儿村",
+    "hash": "31616971cebad6d8"
+  },
+  {
+    "name": "移形换影",
+    "file": "icons/nec_01_08_v2.png",
+    "group": "女儿村",
+    "hash": "071b4d45656563a2"
+  },
+  {
+    "name": "红袖飘香",
+    "file": "icons/nec_02_04.png",
+    "group": "女儿村",
+    "hash": "a61e12d2d2d29ab6"
+  },
+  {
+    "name": "娉婷袅娜",
+    "file": "icons/nec_01_10_v2.png",
+    "group": "女儿村",
+    "hash": "27172b69cc493115"
+  },
+  {
+    "name": "莲花轻舞",
+    "file": "icons/nec_02_06.png",
+    "group": "女儿村",
+    "hash": "b3d2d4f2aad2c692"
+  },
+  {
+    "name": "轻如鸿毛",
+    "file": "icons/nec_02_03_v2.png",
+    "group": "女儿村",
+    "hash": "0f6767672961c315"
+  },
+  {
+    "name": "闭月羞花",
+    "file": "icons/nec_02_08.png",
+    "group": "女儿村",
+    "hash": "97abeceda8aa9692"
+  },
+  {
+    "name": "飞花摘叶",
+    "file": "icons/nec_02_04_v2.png",
+    "group": "女儿村",
+    "hash": "0731387d4c2e3315"
+  },
+  {
+    "name": "香飘兰麝",
+    "file": "icons/nec_02_10.png",
+    "group": "女儿村",
+    "hash": "a7b3f2e8d2d696b2"
+  },
+  {
+    "name": "一气化三清",
+    "file": "icons/wzg_01_01_v2.png",
+    "group": "五庄观",
+    "hash": "abcc8eaef3a6ccce"
+  },
+  {
+    "name": "七星遁",
+    "file": "icons/wzg_01_02.png",
+    "group": "五庄观",
+    "hash": "93a58da9a7ae93b2"
+  },
+  {
+    "name": "三花聚顶",
+    "file": "icons/wzg_01_02_v2.png",
+    "group": "五庄观",
+    "hash": "b7b62f7171736968"
+  },
+  {
+    "name": "乾坤妙法",
+    "file": "icons/wzg_01_03_v2.png",
+    "group": "五庄观",
+    "hash": "7359252d3925b331"
+  },
+  {
+    "name": "乾坤袖",
+    "file": "icons/wzg_01_05.png",
+    "group": "五庄观",
+    "hash": "b2ccdcdccce8f0b2"
+  },
+  {
+    "name": "修仙术",
+    "file": "icons/wzg_01_06.png",
+    "group": "五庄观",
+    "hash": "9babc5e5b5b1b9a6"
+  },
+  {
+    "name": "周易学",
+    "file": "icons/wzg_01_07.png",
+    "group": "五庄观",
+    "hash": "97e9ccdcdccce892"
+  },
+  {
+    "name": "天地同寿",
+    "file": "icons/wzg_01_04_v2.png",
+    "group": "五庄观",
+    "hash": "356b47d373399134"
+  },
+  {
+    "name": "太极生化",
+    "file": "icons/wzg_01_05_v2.png",
+    "group": "五庄观",
+    "hash": "337934bc9696c8b2"
+  },
+  {
+    "name": "斗转星移",
+    "file": "icons/wzg_01_06_v2.png",
+    "group": "五庄观",
+    "hash": "272ddccddb466637"
+  },
+  {
+    "name": "日月乾坤",
+    "file": "icons/wzg_01_07_v2.png",
+    "group": "五庄观",
+    "hash": "3b6d72b296b6d8a9"
+  },
+  {
+    "name": "明性修身",
+    "file": "icons/wzg_02_02.png",
+    "group": "五庄观",
+    "hash": "adecfcfcad99b1aa"
+  },
+  {
+    "name": "混元道果",
+    "file": "icons/wzg_02_03.png",
+    "group": "五庄观",
+    "hash": "9fe3e3e2beb1b392"
+  },
+  {
+    "name": "潇湘仙雨",
+    "file": "icons/wzg_02_04.png",
+    "group": "五庄观",
+    "hash": "a38cf4a4ccdc8cb2"
+  },
+  {
+    "name": "炼气化神",
+    "file": "icons/wzg_01_08_v2.png",
+    "group": "五庄观",
+    "hash": "0f3131313131b1a9"
+  },
+  {
+    "name": "烟雨剑法",
+    "file": "icons/wzg_01_09_v2.png",
+    "group": "五庄观",
+    "hash": "5b8ba9978997d635"
+  },
+  {
+    "name": "玄黄秘术",
+    "file": "icons/wzg_01_10_v2.png",
+    "group": "五庄观",
+    "hash": "333333317169b232"
+  },
+  {
+    "name": "生命之泉",
+    "file": "icons/wzg_02_01_v2.png",
+    "group": "五庄观",
+    "hash": "4d8c8e8eccb2b24e"
+  },
+  {
+    "name": "飘渺式",
+    "file": "icons/wzg_02_02_v2.png",
+    "group": "五庄观",
+    "hash": "23636dcb45c9a9c2"
+  },
+  {
+    "name": "驱尸",
+    "file": "icons/wzg_02_03_v2.png",
+    "group": "五庄观",
+    "hash": "4f33734bd9655737"
+  },
+  {
+    "name": "驱魔",
+    "file": "icons/wzg_02_04_v2.png",
+    "group": "五庄观",
+    "hash": "2929696d70e8f1ad"
+  },
+  {
+    "name": "乾坤塔",
+    "file": "icons/tg_01_01.png",
+    "group": "天宫",
+    "hash": "93b3b3b3b3b3b2aa"
+  },
+  {
+    "name": "云霄步",
+    "file": "icons/tg_01_02.png",
+    "group": "天宫",
+    "hash": "8f23b3b3e3cab2b2"
+  },
+  {
+    "name": "五雷轰顶",
+    "file": "icons/tg_01_01_v2.png",
+    "group": "天宫",
+    "hash": "49cbcb494b9a9b99"
+  },
+  {
+    "name": "傲世诀",
+    "file": "icons/tg_01_04.png",
+    "group": "天宫",
+    "hash": "a7edede9e9a9ed96"
+  },
+  {
+    "name": "天神护体",
+    "file": "icons/tg_01_02_v2.png",
+    "group": "天宫",
+    "hash": "3355ccccd434f2ee"
+  },
+  {
+    "name": "天神护法",
+    "file": "icons/tg_01_03_v2.png",
+    "group": "天宫",
+    "hash": "4f55716ccc66748e"
+  },
+  {
+    "name": "天罡气",
+    "file": "icons/tg_01_07.png",
+    "group": "天宫",
+    "hash": "9333d4f0f0b2aab6"
+  },
+  {
+    "name": "天诛地灭",
+    "file": "icons/tg_01_04_v2.png",
+    "group": "天宫",
+    "hash": "45cdce8ececeeab7"
+  },
+  {
+    "name": "天雷斩",
+    "file": "icons/tg_01_05_v2.png",
+    "group": "天宫",
+    "hash": "572b8a85abb99d73"
+  },
+  {
+    "name": "宁心",
+    "file": "icons/tg_01_06_v2.png",
+    "group": "天宫",
+    "hash": "0d2f635361395c54"
+  },
+  {
+    "name": "宁气诀",
+    "file": "icons/tg_02_01.png",
+    "group": "天宫",
+    "hash": "8fb371f1f1eaea86"
+  },
+  {
+    "name": "掌心雷",
+    "file": "icons/tg_01_07_v2.png",
+    "group": "天宫",
+    "hash": "97296dcf869431b3"
+  },
+  {
+    "name": "浩然正气",
+    "file": "icons/tg_01_08_v2.png",
+    "group": "天宫",
+    "hash": "0f13334492cc86ba"
+  },
+  {
+    "name": "百万神兵",
+    "file": "icons/tg_02_01_v2.png",
+    "group": "天宫",
+    "hash": "31714cb2b2d6d6b2"
+  },
+  {
+    "name": "知己知彼",
+    "file": "icons/tg_02_05_v2.png",
+    "group": "天宫",
+    "hash": "050b71d6ab877193"
+  },
+  {
+    "name": "腾云驾雾",
+    "file": "icons/tg_01_09_v2.png",
+    "group": "天宫",
+    "hash": "4f476fc3919cd472"
+  },
+  {
+    "name": "金刚镯",
+    "file": "icons/tg_01_10_v2.png",
+    "group": "天宫",
+    "hash": "3773cd9e968e6b32"
+  },
+  {
+    "name": "错乱",
+    "file": "icons/tg_02_02_v2.png",
+    "group": "天宫",
+    "hash": "7371eccc8cd06072"
+  },
+  {
+    "name": "镇妖",
+    "file": "icons/tg_02_03_v2.png",
+    "group": "天宫",
+    "hash": "173333333333334c"
+  },
+  {
+    "name": "雷霆万钧",
+    "file": "icons/tg_02_04_v2.png",
+    "group": "天宫",
+    "hash": "2d5b93a5b5138df8"
+  },
+  {
+    "name": "催情大法",
+    "file": "icons/psd_01_01.png",
+    "group": "盘丝洞",
+    "hash": "a7da9aa8b5b296aa"
+  },
+  {
+    "name": "勾魂",
+    "file": "icons/psd_01_09_v2.png",
+    "group": "盘丝洞",
+    "hash": "275f3f6c5999331d"
+  },
+  {
+    "name": "含情脉脉",
+    "file": "icons/psd_01_02_v2.png",
+    "group": "盘丝洞",
+    "hash": "37764c7971795972"
+  },
+  {
+    "name": "复苏",
+    "file": "icons/psd_01_03_v2.png",
+    "group": "盘丝洞",
+    "hash": "1b47c5cd51333369"
+  },
+  {
+    "name": "天外魔音",
+    "file": "icons/psd_01_05.png",
+    "group": "盘丝洞",
+    "hash": "a7d6cacdcdd3d6aa"
+  },
+  {
+    "name": "天罗地网",
+    "file": "icons/psd_01_04_v2.png",
+    "group": "盘丝洞",
+    "hash": "6fd3848ac6ccc22e"
+  },
+  {
+    "name": "天蚕丝",
+    "file": "icons/psd_01_05_v2.png",
+    "group": "盘丝洞",
+    "hash": "435c3c6969534336"
+  },
+  {
+    "name": "夺命蛛丝",
+    "file": "icons/psd_01_06_v2.png",
+    "group": "盘丝洞",
+    "hash": "25534c6c676f461b"
+  },
+  {
+    "name": "姐妹同心",
+    "file": "icons/psd_01_07_v2.png",
+    "group": "盘丝洞",
+    "hash": "5ed9b8bc95dd6cd2"
+  },
+  {
+    "name": "姐妹相随",
+    "file": "icons/psd_01_10.png",
+    "group": "盘丝洞",
+    "hash": "9bb6e4c8cae690a2"
+  },
+  {
+    "name": "幻境术",
+    "file": "icons/psd_02_01.png",
+    "group": "盘丝洞",
+    "hash": "baa9cccec6c6b892"
+  },
+  {
+    "name": "摄魂",
+    "file": "icons/psd_02_02.png",
+    "group": "盘丝洞",
+    "hash": "b28e9aacd09ab29a"
+  },
+  {
+    "name": "瘴气",
+    "file": "icons/psd_01_10_v2.png",
+    "group": "盘丝洞",
+    "hash": "0f3369111b391387"
+  },
+  {
+    "name": "盘丝大法",
+    "file": "icons/psd_02_04.png",
+    "group": "盘丝洞",
+    "hash": "b3d3d6d2f2d692a9"
+  },
+  {
+    "name": "盘丝舞",
+    "file": "icons/psd_02_01_v2.png",
+    "group": "盘丝洞",
+    "hash": "69d1519415f5514c"
+  },
+  {
+    "name": "盘丝阵",
+    "file": "icons/psd_02_02_v2.png",
+    "group": "盘丝洞",
+    "hash": "6e1b4b317232a8aa"
+  },
+  {
+    "name": "秋波暗送",
+    "file": "icons/psd_02_07.png",
+    "group": "盘丝洞",
+    "hash": "b7d3fce4ccc2c4b2"
+  },
+  {
+    "name": "蛛丝阵法",
+    "file": "icons/psd_02_09.png",
+    "group": "盘丝洞",
+    "hash": "b7d3ceda92ce92a2"
+  },
+  {
+    "name": "魔音摄魂",
+    "file": "icons/psd_02_03_v2.png",
+    "group": "盘丝洞",
+    "hash": "17e9956b6b0f2b33"
+  },
+  {
+    "name": "深海呓语",
+    "file": "icons/dhy_01_01.png",
+    "group": "东海渊",
+    "hash": "8e93b1b4b2b2b2a2"
+  },
+  {
+    "name": "远古之境",
+    "file": "icons/dhy_01_02.png",
+    "group": "东海渊",
+    "hash": "96b3b29a93b2a69a"
+  },
+  {
+    "name": "混沌之谜",
+    "file": "icons/dhy_01_03.png",
+    "group": "东海渊",
+    "hash": "d3b3b2d9b9e6e4da"
+  },
+  {
+    "name": "长生之祀",
+    "file": "icons/dhy_01_04.png",
+    "group": "东海渊",
+    "hash": "8cb3b2b2b2b2a4aa"
+  },
+  {
+    "name": "潮汐之咒",
+    "file": "icons/dhy_01_05.png",
+    "group": "东海渊",
+    "hash": "8ab69ccaf2b0ea8a"
+  },
+  {
+    "name": "澄心之浪",
+    "file": "icons/dhy_01_06.png",
+    "group": "东海渊",
+    "hash": "c69bbcbef2d6ecb2"
+  },
+  {
+    "name": "遨游",
+    "file": "icons/dhy_01_07.png",
+    "group": "东海渊",
+    "hash": "33ccd6b292b2b2ca"
+  },
+  {
+    "name": "沉没",
+    "file": "icons/dhy_01_04_v2.png",
+    "group": "东海渊",
+    "hash": "0d6336cc4c585d69"
+  },
+  {
+    "name": "汹涌",
+    "file": "icons/dhy_01_05_v2.png",
+    "group": "东海渊",
+    "hash": "271b3f311d59450b"
+  },
+  {
+    "name": "聆音",
+    "file": "icons/dhy_01_06_v2.png",
+    "group": "东海渊",
+    "hash": "516d676d67657945"
+  },
+  {
+    "name": "虫之嗟",
+    "file": "icons/dhy_02_04.png",
+    "group": "东海渊",
+    "hash": "ec9abba9d2d2fcca"
+  },
+  {
+    "name": "蛙之影",
+    "file": "icons/dhy_01_02_v2.png",
+    "group": "东海渊",
+    "hash": "1b6577b363c98965"
+  },
+  {
+    "name": "龟之象",
+    "file": "icons/dhy_01_03_v2.png",
+    "group": "东海渊",
+    "hash": "2d13332970226529"
+  },
+  {
+    "name": "森罗万象",
+    "file": "icons/dhy_02_01_v2.png",
+    "group": "东海渊",
+    "hash": "4b3737354d496943"
+  },
+  {
+    "name": "海市蜃楼",
+    "file": "icons/dhy_02_03_v2.png",
+    "group": "东海渊",
+    "hash": "a9b992dabb71b6b6"
+  },
+  {
+    "name": "神游物外",
+    "file": "icons/dhy_02_02_v2.png",
+    "group": "东海渊",
+    "hash": "2b5d6d475f4c4d45"
+  },
+  {
+    "name": "万里烟波",
+    "file": "icons/dhy_01_08_v2.png",
+    "group": "东海渊",
+    "hash": "051b4b3a064a4a24"
+  },
+  {
+    "name": "涤荡",
+    "file": "icons/dhy_01_09_v2.png",
+    "group": "东海渊",
+    "hash": "7b0d976363f3b549"
+  },
+  {
+    "name": "暗涌",
+    "file": "icons/dhy_01_10_v2.png",
+    "group": "东海渊",
+    "hash": "4d5333313361516d"
+  },
+  {
+    "name": "随波逐浪",
+    "file": "icons/dhy_01_07_v2.png",
+    "group": "东海渊",
+    "hash": "5b2726662df1cdcd"
+  },
+  {
+    "name": "万灵诸念",
+    "file": "icons/sml_01_01.png",
+    "group": "神木林",
+    "hash": "acc3c3a7b09cbcba"
+  },
+  {
+    "name": "万物轮转",
+    "file": "icons/sml_01_02.png",
+    "group": "神木林",
+    "hash": "ccb3e8d8d8c6aaba"
+  },
+  {
+    "name": "冰川怒",
+    "file": "icons/sml_01_05_v2.png",
+    "group": "神木林",
+    "hash": "db93b3a6c68e9c92"
+  },
+  {
+    "name": "叶隐",
+    "file": "icons/sml_01_09_v2.png",
+    "group": "神木林",
+    "hash": "97332979132f67de"
+  },
+  {
+    "name": "天人庇护",
+    "file": "icons/sml_01_05.png",
+    "group": "神木林",
+    "hash": "8ab9b9b0b9ecc6a0"
+  },
+  {
+    "name": "尘土刃",
+    "file": "icons/sml_01_03_v2.png",
+    "group": "神木林",
+    "hash": "b92b3333332bab94"
+  },
+  {
+    "name": "巫咒",
+    "file": "icons/sml_01_07.png",
+    "group": "神木林",
+    "hash": "ccb3a4acb8aab2ba"
+  },
+  {
+    "name": "星月之惠",
+    "file": "icons/sml_01_06_v2.png",
+    "group": "神木林",
+    "hash": "8bb72369e3b3b8a6"
+  },
+  {
+    "name": "炎护",
+    "file": "icons/sml_01_08_v2.png",
+    "group": "神木林",
+    "hash": "1f37337965446d32"
+  },
+  {
+    "name": "瞬息万变",
+    "file": "icons/sml_01_10.png",
+    "group": "神木林",
+    "hash": "859bb9b0a89ab2a2"
+  },
+  {
+    "name": "神木呓语",
+    "file": "icons/sml_02_02_v2.png",
+    "group": "神木林",
+    "hash": "c9e9ea96ceed86ac"
+  },
+  {
+    "name": "神木恩泽",
+    "file": "icons/sml_02_02.png",
+    "group": "神木林",
+    "hash": "cc9bb1a0f8e092ba"
+  },
+  {
+    "name": "荆棘舞",
+    "file": "icons/sml_01_04_v2.png",
+    "group": "神木林",
+    "hash": "070b193d79e1ee9a"
+  },
+  {
+    "name": "落叶萧萧",
+    "file": "icons/sml_01_07_v2.png",
+    "group": "神木林",
+    "hash": "b70d252737dfbfa4"
+  },
+  {
+    "name": "蜜润",
+    "file": "icons/sml_02_01_v2.png",
+    "group": "神木林",
+    "hash": "0f2b4b67751b29a4"
+  },
+  {
+    "name": "蝼蚁蚀天",
+    "file": "icons/sml_01_10_v2.png",
+    "group": "神木林",
+    "hash": "8d2b7131737171b4"
+  },
+  {
+    "name": "血雨",
+    "file": "icons/sml_01_02_v2.png",
+    "group": "神木林",
+    "hash": "9b376d49caa4ac9e"
+  },
+  {
+    "name": "雾杀",
+    "file": "icons/sml_01_01_v2.png",
+    "group": "神木林",
+    "hash": "470b39754c69bc9a"
+  },
+  {
+    "name": "驭灵咒",
+    "file": "icons/sml_02_09.png",
+    "group": "神木林",
+    "hash": "ceb1a4a4b5bdf0f0"
+  },
+  {
+    "name": "五行学说",
+    "file": "icons/pts_01_01.png",
+    "group": "普陀山",
+    "hash": "97b1ec8e96ccb0b2"
+  },
+  {
+    "name": "五行扭转",
+    "file": "icons/pts_01_02.png",
+    "group": "普陀山",
+    "hash": "b375acb2b2ae8eb2"
+  },
+  {
+    "name": "五行错位",
+    "file": "icons/pts_01_01_v2.png",
+    "group": "普陀山",
+    "hash": "37614c8e928e6db8"
+  },
+  {
+    "name": "地裂火",
+    "file": "icons/pts_01_02_v2.png",
+    "group": "普陀山",
+    "hash": "4f5d9cdcda96ee32"
+  },
+  {
+    "name": "坐莲",
+    "file": "icons/pts_01_03_v2.png",
+    "group": "普陀山",
+    "hash": "33333331694d491d"
+  },
+  {
+    "name": "巨岩破",
+    "file": "icons/pts_01_04_v2.png",
+    "group": "普陀山",
+    "hash": "0f33616c4ed4e3a7"
+  },
+  {
+    "name": "护法金刚",
+    "file": "icons/pts_01_07.png",
+    "group": "普陀山",
+    "hash": "a7a2d4e8b2e8d6aa"
+  },
+  {
+    "name": "日月光华",
+    "file": "icons/pts_01_08.png",
+    "group": "普陀山",
+    "hash": "8eb3f4ecceecd492"
+  },
+  {
+    "name": "普度众生",
+    "file": "icons/pts_01_09.png",
+    "group": "普陀山",
+    "hash": "b7aba7e592aaa8ba"
+  },
+  {
+    "name": "杨柳甘露",
+    "file": "icons/pts_01_07_v2.png",
+    "group": "普陀山",
+    "hash": "9733296d6f67c7a3"
+  },
+  {
+    "name": "灵动九天",
+    "file": "icons/pts_01_08_v2.png",
+    "group": "普陀山",
+    "hash": "8dcc8cae8e92b3b3"
+  },
+  {
+    "name": "灵性",
+    "file": "icons/pts_02_02.png",
+    "group": "普陀山",
+    "hash": "b368c8e8f6c0d896"
+  },
+  {
+    "name": "紧箍咒",
+    "file": "icons/pts_01_09_v2.png",
+    "group": "普陀山",
+    "hash": "051b293171cc132d"
+  },
+  {
+    "name": "自在心法",
+    "file": "icons/pts_01_10_v2.png",
+    "group": "普陀山",
+    "hash": "4d75954c457d4d51"
+  },
+  {
+    "name": "苍茫树",
+    "file": "icons/pts_02_01_v2.png",
+    "group": "普陀山",
+    "hash": "0f336969303213b2"
+  },
+  {
+    "name": "莲花妙法",
+    "file": "icons/pts_02_02_v2.png",
+    "group": "普陀山",
+    "hash": "4d0b7154d2499b39"
+  },
+  {
+    "name": "莲花宝座",
+    "file": "icons/pts_02_07.png",
+    "group": "普陀山",
+    "hash": "a733f0e8e892b2a8"
+  },
+  {
+    "name": "观音咒",
+    "file": "icons/pts_02_08.png",
+    "group": "普陀山",
+    "hash": "9bb393b3b3a9a896"
+  },
+  {
+    "name": "金刚经",
+    "file": "icons/pts_02_09.png",
+    "group": "普陀山",
+    "hash": "b395e9e9b1b1ad9c"
+  },
+  {
+    "name": "靛沧海",
+    "file": "icons/pts_02_03_v2.png",
+    "group": "普陀山",
+    "hash": "374dcd6d4949d535"
+  },
+  {
+    "name": "颠倒五行",
+    "file": "icons/pts_02_04_v2.png",
+    "group": "普陀山",
+    "hash": "151333292d294d17"
+  },
+  {
+    "name": "不动如山",
+    "file": "icons/lbc_01_03_v2.png",
+    "group": "凌波城",
+    "hash": "edaba24dcea9f8a6"
+  },
+  {
+    "name": "九转玄功",
+    "file": "icons/lbc_01_02.png",
+    "group": "凌波城",
+    "hash": "8e93b1f0d2ea92aa"
+  },
+  {
+    "name": "啸傲",
+    "file": "icons/lbc_01_03.png",
+    "group": "凌波城",
+    "hash": "b38da9bcb1e6b6aa"
+  },
+  {
+    "name": "天地无极",
+    "file": "icons/lbc_01_04.png",
+    "group": "凌波城",
+    "hash": "ada3b9f5dccbf0b0"
+  },
+  {
+    "name": "天崩地裂",
+    "file": "icons/lbc_01_07_v2.png",
+    "group": "凌波城",
+    "hash": "8f133b7dce9b93ac"
+  },
+  {
+    "name": "惊涛怒",
+    "file": "icons/lbc_01_09_v2.png",
+    "group": "凌波城",
+    "hash": "977331656dd897ac"
+  },
+  {
+    "name": "指地成钢",
+    "file": "icons/lbc_02_03_v2.png",
+    "group": "凌波城",
+    "hash": "973133714d79e8ac"
+  },
+  {
+    "name": "断岳势",
+    "file": "icons/lbc_01_06_v2.png",
+    "group": "凌波城",
+    "hash": "9f2371d1976ee894"
+  },
+  {
+    "name": "无穷妙道",
+    "file": "icons/lbc_02_01_v2.png",
+    "group": "凌波城",
+    "hash": "87193767d3d329b0"
+  },
+  {
+    "name": "武神显圣",
+    "file": "icons/lbc_01_10.png",
+    "group": "凌波城",
+    "hash": "e992d6ac8eaac686"
+  },
+  {
+    "name": "气吞山河",
+    "file": "icons/lbc_02_01.png",
+    "group": "凌波城",
+    "hash": "9aa7a5e4cabac696"
+  },
+  {
+    "name": "法天象地",
+    "file": "icons/lbc_02_02.png",
+    "group": "凌波城",
+    "hash": "b3eeba9abab2b2ba"
+  },
+  {
+    "name": "浪涌",
+    "file": "icons/lbc_01_08_v2.png",
+    "group": "凌波城",
+    "hash": "872911396dcb97bc"
+  },
+  {
+    "name": "碎星诀",
+    "file": "icons/lbc_01_01_v2.png",
+    "group": "凌波城",
+    "hash": "1b173533335757ac"
+  },
+  {
+    "name": "穿云破空",
+    "file": "icons/lbc_01_04_v2.png",
+    "group": "凌波城",
+    "hash": "9f33d39755d6baa8"
+  },
+  {
+    "name": "纵地金光",
+    "file": "icons/lbc_02_02_v2.png",
+    "group": "凌波城",
+    "hash": "8d37171573694dac"
+  },
+  {
+    "name": "翻江搅海",
+    "file": "icons/lbc_01_10_v2.png",
+    "group": "凌波城",
+    "hash": "8da7a3b3a78bb3a4"
+  },
+  {
+    "name": "腾雷",
+    "file": "icons/lbc_02_04_v2.png",
+    "group": "凌波城",
+    "hash": "cf3931b39bb7b7ac"
+  },
+  {
+    "name": "裂石",
+    "file": "icons/lbc_01_05_v2.png",
+    "group": "凌波城",
+    "hash": "952b1636266edca4"
+  },
+  {
+    "name": "诛魔",
+    "file": "icons/lbc_02_10.png",
+    "group": "凌波城",
+    "hash": "8cb2f3e2c2caaca6"
+  },
+  {
+    "name": "镇魂诀",
+    "file": "icons/lbc_01_02_v2.png",
+    "group": "凌波城",
+    "hash": "9b373b3737535ecc"
+  },
+  {
+    "name": "乾坤借速",
+    "file": "icons/zj_02_03_v2.png",
+    "group": "坐骑技能",
+    "hash": "9eb5d5d2c3ceaeb2"
+  },
+  {
+    "name": "偃旗息鼓",
+    "file": "icons/zj_01_09_v2.png",
+    "group": "坐骑技能",
+    "hash": "9496abe9e9b3968e"
+  },
+  {
+    "name": "变化咒",
+    "file": "icons/qt_01_01_v2.png",
+    "group": "其它",
+    "hash": "a333959195e89bb2"
+  },
+  {
+    "name": "大浪淘沙",
+    "file": "icons/zj_01_04_v2.png",
+    "group": "坐骑技能",
+    "hash": "ce8a8a2e8bcc8e9e"
+  },
+  {
+    "name": "延年益寿",
+    "file": "icons/zj_01_03_v2.png",
+    "group": "坐骑技能",
+    "hash": "b379d4a292d5b1b2"
+  },
+  {
+    "name": "开天辟地",
+    "file": "icons/zj_01_06_v2.png",
+    "group": "坐骑技能",
+    "hash": "66a6b2be9ab1ec96"
+  },
+  {
+    "name": "忠贯日月",
+    "file": "icons/zj_01_01_v2.png",
+    "group": "坐骑技能",
+    "hash": "5355acd8d8ce7596"
+  },
+  {
+    "name": "正身清心",
+    "file": "icons/zj_01_02_v2.png",
+    "group": "坐骑技能",
+    "hash": "8c968eb2968acab2"
+  },
+  {
+    "name": "水来土掩",
+    "file": "icons/zj_02_01_v2.png",
+    "group": "坐骑技能",
+    "hash": "a4c7cbf3abb397b3"
+  },
+  {
+    "name": "炫火乱舞",
+    "file": "icons/zj_01_05_v2.png",
+    "group": "坐骑技能",
+    "hash": "636494b2b2cec93b"
+  },
+  {
+    "name": "金刚护身",
+    "file": "icons/zj_01_08_v2.png",
+    "group": "坐骑技能",
+    "hash": "9696b2336951c9b7"
+  },
+  {
+    "name": "铜墙铁壁",
+    "file": "icons/zj_01_10_v2.png",
+    "group": "坐骑技能",
+    "hash": "0f23b2b2b6baaab2"
+  },
+  {
+    "name": "飞火流星",
+    "file": "icons/zj_02_02_v2.png",
+    "group": "坐骑技能",
+    "hash": "a9998a8e8cb6f2e8"
+  },
+  {
+    "name": "丹元济会",
+    "file": "icons/jq_01_02_v2.png",
+    "group": "剧情技能",
+    "hash": "4bd4eed94ccbd46d"
+  },
+  {
+    "name": "仙灵店铺",
+    "file": "icons/jq_01_06_v2.png",
+    "group": "剧情技能",
+    "hash": "871b39ddc5cfdba3"
+  },
+  {
+    "name": "变化之术",
+    "file": "icons/jq_01_03_v2.png",
+    "group": "剧情技能",
+    "hash": "2753e5f35b4fea15"
+  },
+  {
+    "name": "古董评估",
+    "file": "icons/jq_02_01_v2.png",
+    "group": "剧情技能",
+    "hash": "274bd4c9c6c6c6b2"
+  },
+  {
+    "name": "召唤兽图鉴",
+    "file": "icons/jq_02_05_v2.png",
+    "group": "剧情技能",
+    "hash": "038fd2cecece9386"
+  },
+  {
+    "name": "奇门遁甲",
+    "file": "icons/jq_01_05_v2.png",
+    "group": "剧情技能",
+    "hash": "4570d26c64db3305"
+  },
+  {
+    "name": "妙手空空",
+    "file": "icons/jq_01_10_v2.png",
+    "group": "剧情技能",
+    "hash": "1fc5457df959ac57"
+  },
+  {
+    "name": "宝石工艺",
+    "file": "icons/jq_01_07_v2.png",
+    "group": "剧情技能",
+    "hash": "0fd6d4cdc5cfd68d"
+  },
+  {
+    "name": "建筑之术",
+    "file": "icons/jq_01_01_v2.png",
+    "group": "剧情技能",
+    "hash": "6dc9f8b636e6c4b1"
+  },
+  {
+    "name": "打坐",
+    "file": "icons/jq_01_09_v2.png",
+    "group": "剧情技能",
+    "hash": "27ccd47155694a16"
+  },
+  {
+    "name": "火眼金睛",
+    "file": "icons/jq_01_04_v2.png",
+    "group": "剧情技能",
+    "hash": "27e4d4b2ea54d4b2"
+  },
+  {
+    "name": "精修",
+    "file": "icons/jq_02_02_v2.png",
+    "group": "剧情技能",
+    "hash": "17b2322928ecc60e"
+  },
+  {
+    "name": "装备图鉴",
+    "file": "icons/jq_02_04_v2.png",
+    "group": "剧情技能",
+    "hash": "07879ad6d6d6971f"
+  },
+  {
+    "name": "调息",
+    "file": "icons/jq_01_08_v2.png",
+    "group": "剧情技能",
+    "hash": "2f97b2e9d5bae597"
+  },
+  {
+    "name": "送花",
+    "file": "icons/jq_02_03_v2.png",
+    "group": "剧情技能",
+    "hash": "43453533bd25a58f"
+  },
+  {
+    "name": "九阴勾魂",
+    "file": "icons/df_01_01.png",
+    "group": "阴曹地府",
+    "hash": "9e3260ccb4d4d6a2"
+  },
+  {
+    "name": "修罗隐身",
+    "file": "icons/df_01_01_v2.png",
+    "group": "阴曹地府",
+    "hash": "4329d9515973330f"
+  },
+  {
+    "name": "六道轮回",
+    "file": "icons/df_01_03.png",
+    "group": "阴曹地府",
+    "hash": "b3f1cc8e8eceb29a"
+  },
+  {
+    "name": "判官令",
+    "file": "icons/df_01_02_v2.png",
+    "group": "阴曹地府",
+    "hash": "5769694971615570"
+  },
+  {
+    "name": "勘察令",
+    "file": "icons/df_01_03_v2.png",
+    "group": "阴曹地府",
+    "hash": "07c9d595cdf33369"
+  },
+  {
+    "name": "寡欲令",
+    "file": "icons/df_01_06.png",
+    "group": "阴曹地府",
+    "hash": "8e3333bab232ccba"
+  },
+  {
+    "name": "尸气漫天",
+    "file": "icons/df_01_05_v2.png",
+    "group": "阴曹地府",
+    "hash": "476b717131ab8a56"
+  },
+  {
+    "name": "尸腐恶",
+    "file": "icons/df_01_08.png",
+    "group": "阴曹地府",
+    "hash": "b3ccd4d4d4cce4b2"
+  },
+  {
+    "name": "尸腐毒",
+    "file": "icons/df_01_06_v2.png",
+    "group": "阴曹地府",
+    "hash": "23ccd4d6d4d4f8ba"
+  },
+  {
+    "name": "幽冥术",
+    "file": "icons/df_01_10.png",
+    "group": "阴曹地府",
+    "hash": "b2b2eab2b4b4d4b2"
+  },
+  {
+    "name": "幽冥鬼眼",
+    "file": "icons/df_01_07_v2.png",
+    "group": "阴曹地府",
+    "hash": "4f2b71296b337312"
+  },
+  {
+    "name": "拘魂决",
+    "file": "icons/df_02_02.png",
+    "group": "阴曹地府",
+    "hash": "93b1edccbab3b3b0"
+  },
+  {
+    "name": "无常步",
+    "file": "icons/df_02_03.png",
+    "group": "阴曹地府",
+    "hash": "9ba3e383999e82b2"
+  },
+  {
+    "name": "还阳术",
+    "file": "icons/df_01_08_v2.png",
+    "group": "阴曹地府",
+    "hash": "2761175b0f336c17"
+  },
+  {
+    "name": "通灵术",
+    "file": "icons/df_02_05.png",
+    "group": "阴曹地府",
+    "hash": "963331e8cccc8eb2"
+  },
+  {
+    "name": "阎罗令",
+    "file": "icons/df_01_09_v2.png",
+    "group": "阴曹地府",
+    "hash": "6b59696971717172"
+  },
+  {
+    "name": "阴魂不散",
+    "file": "icons/df_02_07.png",
+    "group": "阴曹地府",
+    "hash": "b2b1968ea8b2b2b6"
+  },
+  {
+    "name": "魂飞魄散",
+    "file": "icons/df_02_03_v2.png",
+    "group": "阴曹地府",
+    "hash": "37b7b5d5564d7163"
+  },
+  {
+    "name": "黄泉之息",
+    "file": "icons/df_02_02_v2.png",
+    "group": "阴曹地府",
+    "hash": "0dc9cd4f3371bb1a"
+  },
+  {
+    "name": "诱袭",
+    "file": "icons/tjc_01_01_v2.png",
+    "group": "天机城",
+    "hash": "8f3f98d8683436be"
+  },
+  {
+    "name": "破击",
+    "file": "icons/tjc_01_02_v2.png",
+    "group": "天机城",
+    "hash": "451b191e65d97d2f"
+  },
+  {
+    "name": "针锋相对",
+    "file": "icons/tjc_01_03_v2.png",
+    "group": "天机城",
+    "hash": "572d2913696d5e60"
+  },
+  {
+    "name": "攻守易位",
+    "file": "icons/tjc_01_04_v2.png",
+    "group": "天机城",
+    "hash": "874bc94d6da5b7c9"
+  },
+  {
+    "name": "天马行空",
+    "file": "icons/tjc_01_05_v2.png",
+    "group": "天机城",
+    "hash": "451b131d39795386"
+  },
+  {
+    "name": "匠心·削铁",
+    "file": "icons/tjc_01_06.png",
+    "group": "天机城",
+    "hash": "9ab232b2b2b2b2aa"
+  },
+  {
+    "name": "匠心·固甲",
+    "file": "icons/tjc_01_07.png",
+    "group": "天机城",
+    "hash": "ac92b2f4eca8dac6"
+  },
+  {
+    "name": "匠心·睿锐",
+    "file": "icons/tjc_01_08.png",
+    "group": "天机城",
+    "hash": "ecd2d2b2d2b2ced2"
+  },
+  {
+    "name": "锋芒毕露",
+    "file": "icons/tjc_01_09_v2.png",
+    "group": "天机城",
+    "hash": "4d1372545533b24c"
+  },
+  {
+    "name": "鬼斧神工",
+    "file": "icons/tjc_01_10_v2.png",
+    "group": "天机城",
+    "hash": "4d53533b6dd99b45"
+  },
+  {
+    "name": "移山填海",
+    "file": "icons/tjc_02_01_v2.png",
+    "group": "天机城",
+    "hash": "c59b3b70f8b0808c"
+  },
+  {
+    "name": "一发而动",
+    "file": "icons/tjc_02_02_v2.png",
+    "group": "天机城",
+    "hash": "2a19d68cd3333b8a"
+  },
+  {
+    "name": "逃离技巧",
+    "file": "icons/fz_01_08_v2.png",
+    "group": "辅助技能",
+    "hash": "4799ac64b32a72aa"
+  },
+  {
+    "name": "黎魂",
+    "file": "icons/jlc_01_01_v2.png",
+    "group": "九黎城",
+    "hash": "8d5576632b89659b"
+  },
+  {
+    "name": "战鼓",
+    "file": "icons/jlc_01_02_v2.png",
+    "group": "九黎城",
+    "hash": "9b31475f57e53193"
+  },
+  {
+    "name": "怒啸",
+    "file": "icons/jlc_01_03_v2.png",
+    "group": "九黎城",
+    "hash": "b38b55cdd12b17b5"
+  },
+  {
+    "name": "炎魂",
+    "file": "icons/jlc_01_04_v2.png",
+    "group": "九黎城",
+    "hash": "c68eb3b369f1b3a9"
+  },
+  {
+    "name": "枫影二刃",
+    "file": "icons/jlc_01_05_v2.png",
+    "group": "九黎城",
+    "hash": "3367ceab353d130a"
+  },
+  {
+    "name": "一斧开天",
+    "file": "icons/jlc_01_06_v2.png",
+    "group": "九黎城",
+    "hash": "9b1b39c1eb6d361a"
+  },
+  {
+    "name": "三荒尽灭",
+    "file": "icons/jlc_01_07_v2.png",
+    "group": "九黎城",
+    "hash": "9723617312db51d4"
+  },
+  {
+    "name": "铁血生风",
+    "file": "icons/jlc_01_08_v2.png",
+    "group": "九黎城",
+    "hash": "89159d616933139a"
+  },
+  {
+    "name": "力辟苍穹",
+    "file": "icons/jlc_01_09_v2.png",
+    "group": "九黎城",
+    "hash": "a79dc999b3b3d292"
+  },
+  {
+    "name": "故壤归心",
+    "file": "icons/jlc_01_10_v2.png",
+    "group": "九黎城",
+    "hash": "97736d6d1257658a"
+  },
+  {
+    "name": "虫之噬",
+    "file": "icons/dhy_01_01_v2.png",
+    "group": "东海渊",
+    "hash": "4b1736bab6347945"
+  },
+  {
+    "name": "唤魔·堕羽",
+    "file": "icons/nbm_01_04_v2.png",
+    "group": "女魃墓",
+    "hash": "9dcfcfd163dd9bae"
+  },
+  {
+    "name": "幽冥灵魄",
+    "file": "icons/nbm_01_05_v2.png",
+    "group": "女魃墓",
+    "hash": "5d37630943673d7d"
+  },
+  {
+    "name": "净世煌火",
+    "file": "icons/nbm_01_07_v2.png",
+    "group": "女魃墓",
+    "hash": "5bc686422eb2cecc"
+  },
+  {
+    "name": "迷毒之缚",
+    "file": "icons/nbm_01_09_v2.png",
+    "group": "女魃墓",
+    "hash": "578c8e8eca8ecee2"
+  },
+  {
+    "name": "恐怖之泣",
+    "file": "icons/nbm_02_01_v2.png",
+    "group": "女魃墓",
+    "hash": "96ced69696b2b2aa"
+  },
+  {
+    "name": "唤魔·毒魅",
+    "file": "icons/nbm_02_03_v2.png",
+    "group": "女魃墓",
+    "hash": "53a56425f99bc6ec"
+  },
+  {
+    "name": "唤灵·焚魂",
+    "file": "icons/nbm_02_04_v2.png",
+    "group": "女魃墓",
+    "hash": "156f253373797727"
+  },
+  {
+    "name": "匠心削铁",
+    "file": "icons/tjc_01_06_v2.png",
+    "group": "天机城",
+    "hash": "9b733333333333b2"
+  },
+  {
+    "name": "匠心固甲",
+    "file": "icons/tjc_01_07_v2.png",
+    "group": "天机城",
+    "hash": "4f3371f46da9b2cc"
+  },
+  {
+    "name": "匠心蓄锐",
+    "file": "icons/tjc_01_08_v2.png",
+    "group": "天机城",
+    "hash": "6d935731b3b9ef45"
+  },
+  {
+    "name": "情天恨海",
+    "file": "icons/nec_01_04_v2.png",
+    "group": "女儿村",
+    "hash": "111313135792f2d4"
+  },
+  {
+    "name": "满天花雨",
+    "file": "icons/nec_01_06_v2.png",
+    "group": "女儿村",
+    "hash": "4f1771718e4c131e"
+  },
+  {
+    "name": "红袖添香",
+    "file": "icons/nec_01_09_v2.png",
+    "group": "女儿村",
+    "hash": "0d1b53c1d1d31b97"
+  },
+  {
+    "name": "雨落寒沙",
+    "file": "icons/nec_02_01_v2.png",
+    "group": "女儿村",
+    "hash": "2b6367295b5bd533"
+  },
+  {
+    "name": "莲步轻舞",
+    "file": "icons/nec_02_02_v2.png",
+    "group": "女儿村",
+    "hash": "33d494f22af2d456"
+  },
+  {
+    "name": "落魄符",
+    "file": "icons/fcs_02_01_v2.png",
+    "group": "方寸山",
+    "hash": "b5d5d3d5d595d5d3"
+  },
+  {
+    "name": "失魂符",
+    "file": "icons/fcs_02_07_v2.png",
+    "group": "方寸山",
+    "hash": "9ea6b2dacaac9c92"
+  },
+  {
+    "name": "失心符",
+    "file": "icons/fcs_02_08_v2.png",
+    "group": "方寸山",
+    "hash": "d7b2e8aad6a6a6d2"
+  },
+  {
+    "name": "失忆符",
+    "file": "icons/fcs_02_09_v2.png",
+    "group": "方寸山",
+    "hash": "97a3a7e895bb9adb"
+  },
+  {
+    "name": "追魂符",
+    "file": "icons/fcs_02_10_v2.png",
+    "group": "方寸山",
+    "hash": "13b66b6664a28eac"
+  },
+  {
+    "name": "日光华",
+    "file": "icons/pts_01_05_v2.png",
+    "group": "普陀山",
+    "hash": "333354cc8e5dd493"
+  },
+  {
+    "name": "普渡众生",
+    "file": "icons/pts_01_06_v2.png",
+    "group": "普陀山",
+    "hash": "0b1f5d51b6aa683a"
+  },
+  {
+    "name": "索命令",
+    "file": "icons/df_01_04_v2.png",
+    "group": "阴曹地府",
+    "hash": "0f33716933734cdc"
+  },
+  {
+    "name": "冤魂不散",
+    "file": "icons/df_01_10_v2.png",
+    "group": "阴曹地府",
+    "hash": "3171968e697131b1"
+  },
+  {
+    "name": "锢魂术",
+    "file": "icons/df_02_01_v2.png",
+    "group": "阴曹地府",
+    "hash": "b3313999d9caeaca"
+  },
+  {
+    "name": "杳无音讯",
+    "file": "icons/df_02_04_v2.png",
+    "group": "阴曹地府",
+    "hash": "25d8dad4e4e4d49b"
+  },
+  {
+    "name": "摄魄",
+    "file": "icons/psd_01_01_v2.png",
+    "group": "盘丝洞",
+    "hash": "336eb834496e3606"
+  },
+  {
+    "name": "幻镜术",
+    "file": "icons/psd_01_08_v2.png",
+    "group": "盘丝洞",
+    "hash": "ad9c9197939c8ca5"
+  },
+  {
+    "name": "无敌牛虬",
+    "file": "icons/mwz_01_04_v2.png",
+    "group": "魔王寨",
+    "hash": "2b73696955595496"
+  },
+  {
+    "name": "魔王回首",
+    "file": "icons/mwz_02_01_v2.png",
+    "group": "魔王寨",
+    "hash": "37311935b5cd3971"
+  },
+  {
+    "name": "牛刀小试",
+    "file": "icons/qt_01_02_v2.png",
+    "group": "其它",
+    "hash": "0b8fcdd9b2e6cab2"
+  },
+  {
+    "name": "吃茶去了",
+    "file": "icons/mls_01_01_v2.png",
+    "group": "弥勒山",
+    "hash": "830f1c3839cbcbae"
+  },
+  {
+    "name": "天花乱坠",
+    "file": "icons/mls_01_02_v2.png",
+    "group": "弥勒山",
+    "hash": "e7c7473332168d85"
+  },
+  {
+    "name": "一叶菩提",
+    "file": "icons/mls_01_03_v2.png",
+    "group": "弥勒山",
+    "hash": "1f236359d3672b4d"
+  },
+  {
+    "name": "随遇而安",
+    "file": "icons/mls_01_04_v2.png",
+    "group": "弥勒山",
+    "hash": "972b4919317355a3"
+  },
+  {
+    "name": "福至心灵",
+    "file": "icons/mls_01_05_v2.png",
+    "group": "弥勒山",
+    "hash": "931b0b69311117aa"
+  },
+  {
+    "name": "知足常乐",
+    "file": "icons/mls_01_06_v2.png",
+    "group": "弥勒山",
+    "hash": "857d656373235389"
+  },
+  {
+    "name": "立地成佛",
+    "file": "icons/mls_01_07_v2.png",
+    "group": "弥勒山",
+    "hash": "b2ce8686cc9696ac"
+  },
+  {
+    "name": "吉人天相",
+    "file": "icons/mls_01_08_v2.png",
+    "group": "弥勒山",
+    "hash": "9b33332b3333338a"
+  },
+  {
+    "name": "大肚能容",
+    "file": "icons/mls_01_09_v2.png",
+    "group": "弥勒山",
+    "hash": "b32b3733695923aa"
+  },
+  {
+    "name": "因果·无争",
+    "file": "icons/mls_01_10_v2.png",
+    "group": "弥勒山",
+    "hash": "8eccd593969e1de8"
+  },
+  {
+    "name": "因果·戒宝",
+    "file": "icons/mls_02_01_v2.png",
+    "group": "弥勒山",
+    "hash": "8ecc91b3a69ab386"
+  },
+  {
+    "name": "因果·止怒",
+    "file": "icons/mls_02_02_v2.png",
+    "group": "弥勒山",
+    "hash": "8acc91abc68e39e0"
+  },
+  {
+    "name": "因果·释物",
+    "file": "icons/mls_02_03_v2.png",
+    "group": "弥勒山",
+    "hash": "8ecccdd3b69e94ec"
+  },
+  {
+    "name": "以和为贵",
+    "file": "icons/mls_02_04_v2.png",
+    "group": "弥勒山",
+    "hash": "b2c6868a86b6b8aa"
+  },
+  {
+    "name": "广积善缘",
+    "file": "icons/mls_02_05_v2.png",
+    "group": "弥勒山",
+    "hash": "831f0959d6d11da3"
+  },
+  {
+    "name": "返本归真",
+    "file": "icons/mls_02_06_v2.png",
+    "group": "弥勒山",
+    "hash": "871b3d5913d367a7"
+  },
+  {
+    "name": "随心如意",
+    "file": "icons/mls_02_07_v2.png",
+    "group": "弥勒山",
+    "hash": "831d2cedc5e333b3"
+  },
+  {
+    "name": "破釜沉舟",
+    "file": "icons/zj_01_07_v3.png",
+    "group": "坐骑技能",
+    "hash": "aad6d4f0d6ece896"
+  }
+]

@@ -1,0 +1,17 @@
+@import '../../styles/sim.scss';
+
+.merge-page {
+  padding-bottom: 40px;
+}
+
+/* 焦点在素材卡里的召唤兽头部，不再重复套卡片边框 */
+.pet-head--inner {
+  margin-bottom: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.merge-result {
+  margin-top: $s-16;
+}

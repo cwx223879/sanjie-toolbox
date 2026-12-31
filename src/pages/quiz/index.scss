@@ -1,0 +1,305 @@
+@import '../../styles/theme.scss';
+
+.search__ph {
+  color: $muted;
+  font-size: 26px;
+}
+
+/* 子类筛选条：比大类更轻一些 */
+.chips--sub {
+  margin-top: 12px;
+}
+
+.chip--sm {
+  padding: 6px 18px;
+  font-size: 22px;
+}
+
+/* 拍照搜题入口：放在 sticky 顶栏里，跟搜索框一起吸顶 */
+.ocr-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 72px;
+  border: 1px dashed $brand;
+  border-radius: $radius;
+  background: $brand-soft;
+}
+
+.ocr-btn--busy {
+  border-style: solid;
+  border-color: $border;
+  background: $surface-muted;
+}
+
+.ocr-btn__text {
+  color: $brand;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.ocr-btn--busy .ocr-btn__text {
+  color: $muted;
+}
+
+/* 图标识别结果：搜索框下方、搜索结果上方 */
+.icon-result {
+  overflow: hidden;
+  margin-bottom: $s-20;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.icon-result__hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-20 $s-24;
+  border-bottom: 1px solid $border;
+  background: $brand-soft;
+}
+
+.icon-result__title {
+  color: $brand;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.icon-result__clear {
+  padding: 4px 0 4px $s-16;
+  color: $muted;
+  font-size: 22px;
+}
+
+.icon-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-20 $s-24;
+  border-top: 1px solid $border;
+}
+
+/* 紧跟标题的第一条不要重复描边 */
+.icon-result__hd + .icon-row {
+  border-top: none;
+}
+
+.icon-row__name {
+  flex: 1;
+  min-width: 0;
+  color: $text;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.icon-row__meta {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.icon-tag {
+  margin-left: $s-8;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: $surface-muted;
+  color: $muted;
+  font-size: 20px;
+}
+
+.icon-tag--high {
+  background: $brand-soft;
+  color: $brand;
+  font-weight: 500;
+}
+
+.icon-tag--mid {
+  color: $brand;
+}
+
+.icon-tag--low {
+  color: $muted;
+}
+
+.quiz-row {
+  padding: $s-20 $s-24;
+  border-top: 1px solid $border;
+}
+
+.quiz-row:first-child {
+  border-top: none;
+}
+
+.quiz-row__q {
+  color: $muted;
+  font-size: 24px;
+  line-height: 1.6;
+}
+
+.quiz-row__a {
+  margin-top: $s-8;
+  color: $brand;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.quiz-row__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: $s-12;
+}
+
+.quiz-tag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: $surface-muted;
+  color: $muted;
+  font-size: 20px;
+}
+
+.quiz-score {
+  color: $muted;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-report {
+  margin-left: auto;
+  margin-right: $s-16;
+  padding: 4px 0;
+  color: $brand;
+  font-size: 20px;
+}
+
+/* 官网题库 · 在线结果分组 */
+.remote-group {
+  margin-top: $s-20;
+}
+
+.remote-group__hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-20 $s-24;
+  border-bottom: 1px solid $border;
+  background: $brand-soft;
+}
+
+.remote-group__title {
+  color: $brand;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.remote-group__count {
+  color: $muted;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 检索中 / 检索失败 / 空结果的提示文案 */
+.remote-hint {
+  padding: $s-32 $s-24;
+  color: $muted;
+  font-size: 24px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* 四选项 2x2 网格，正确答案高亮描边 */
+.quiz-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: $s-12;
+}
+
+.quiz-options__cell {
+  box-sizing: border-box;
+  width: 48%;
+  margin-bottom: $s-8;
+  padding: $s-12 $s-16;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  color: $text;
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+.quiz-options__cell--right {
+  border-color: $brand;
+  background: $brand-soft;
+  color: $brand;
+  font-weight: 600;
+}
+
+/* 顶部标题 + 搜索框固定在视口顶部，滚动列表时不消失 */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #f5f4f0;
+  padding-bottom: 16px;
+}
+
+/* 隐私授权弹窗：遮罩铺满视口，面板居中 */
+.privacy {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $s-40;
+  background: rgba(30, 28, 24, 0.45);
+}
+
+.privacy__panel {
+  box-sizing: border-box;
+  width: 100%;
+  padding: $s-32 $s-24 $s-24;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.privacy__title {
+  display: block;
+  margin-bottom: $s-16;
+  color: $text;
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.privacy__text {
+  margin-bottom: $s-24;
+  color: $muted;
+  font-size: 26px;
+  line-height: 1.8;
+}
+
+.privacy__btn {
+  margin-bottom: $s-16;
+  border-radius: $radius;
+  background: $surface-muted;
+  color: $text;
+  font-size: 28px;
+  line-height: 88px;
+
+  &::after {
+    border: none;
+  }
+}
+
+.privacy__btn--agree {
+  background: $brand;
+  color: #fff;
+  font-weight: 600;
+}

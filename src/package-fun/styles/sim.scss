@@ -1,0 +1,442 @@
+@import '../../styles/theme.scss';
+
+/* 打书 / 合宠分包页共用：面板、卡片、按钮、记录与结果 */
+
+.fun-note {
+  margin-top: $s-16;
+  padding: $s-20 $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface-muted;
+}
+
+.fun-note__title {
+  display: block;
+  margin-bottom: $s-8;
+  color: $brand;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.fun-note__line {
+  display: block;
+  margin-top: 6px;
+  color: $muted;
+  font-size: 23px;
+  line-height: 1.75;
+}
+
+.fun-panel {
+  margin-bottom: $s-16;
+  padding: $s-20 $s-20 $s-12;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.fun-panel__hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $s-12;
+}
+
+.fun-panel__title {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.fun-panel__close {
+  color: $brand;
+  font-size: 24px;
+}
+
+.fun-card {
+  margin-bottom: $s-16;
+  padding: $s-20 $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.fun-card__sub {
+  display: block;
+  margin-top: 6px;
+  color: $muted;
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+/* 重新加载按钮 */
+.fun-retry {
+  display: inline-block;
+  margin-top: $s-16;
+  padding: 12px 28px;
+  border: 1px solid rgba(154, 107, 47, 0.35);
+  border-radius: 999px;
+  background: $brand-soft;
+}
+
+.fun-retry__text {
+  color: $brand;
+  font-size: 26px;
+}
+
+.fun-link {
+  flex-shrink: 0;
+  color: $brand;
+  font-size: 24px;
+}
+
+/* 按钮 */
+.fun-actions {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: $s-16;
+}
+
+.fun-btn {
+  margin: 0 $s-16 $s-12 0;
+  padding: 14px 30px;
+  border: 1px solid $border;
+  border-radius: 999px;
+  background: $surface;
+}
+
+.fun-btn--primary {
+  border-color: rgba(154, 107, 47, 0.45);
+  background: $brand;
+}
+
+.fun-btn--primary .fun-btn__text {
+  color: #ffffff;
+}
+
+.fun-btn--big {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 22px 0;
+  border-radius: $radius;
+}
+
+.fun-btn--big .fun-btn__text {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.fun-btn--off {
+  opacity: 0.45;
+}
+
+.fun-btn__text {
+  color: $text;
+  font-size: 26px;
+}
+
+/* 提示语 */
+.fun-warn {
+  display: block;
+  margin-top: $s-12;
+  color: $up;
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+.fun-tip {
+  display: block;
+  margin-top: $s-8;
+  color: $muted;
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+.fun-message {
+  margin-bottom: $s-16;
+  padding: $s-16 $s-24;
+  border-radius: $radius;
+  background: $brand-soft;
+  color: $brand;
+  font-size: 25px;
+}
+
+.fun-message--good {
+  background: rgba(31, 122, 77, 0.1);
+  color: $down;
+}
+
+.fun-message--bad {
+  background: rgba(192, 57, 43, 0.08);
+  color: $up;
+}
+
+/* 操作记录 */
+.fun-log {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-12 0;
+  border-top: 1px solid $border;
+}
+
+.fun-log:first-of-type {
+  border-top: none;
+}
+
+.fun-log__name {
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+  padding-right: $s-16;
+  font-size: 25px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fun-log__add {
+  color: $down;
+  font-size: 23px;
+}
+
+.fun-log__replace {
+  color: $up;
+  font-size: 23px;
+}
+
+/* 规则说明卡（头部摘要） */
+.fun-meta {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: $s-8;
+}
+
+.fun-meta__item {
+  margin-right: $s-24;
+  color: $muted;
+  font-size: 23px;
+}
+
+/* 合宠结果 */
+.fun-result {
+  border-color: rgba(31, 122, 77, 0.35);
+}
+
+.fun-zizhi {
+  margin-top: $s-16;
+  border-top: 1px solid $border;
+}
+
+.fun-zizhi__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-12 0;
+  border-bottom: 1px solid $border;
+}
+
+.fun-zizhi__label {
+  color: $muted;
+  font-size: 24px;
+}
+
+.fun-zizhi__value {
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 技能格空态文案（合宠产物沿用） */
+.fun-skill__empty {
+  width: 100%;
+  color: $muted;
+  font-size: 23px;
+}
+
+/* 空槽位（合宠素材位） */
+.fun-slot {
+  margin-bottom: $s-16;
+  padding: $s-40 $s-24;
+  border: 1px dashed $border;
+  border-radius: $radius-lg;
+  background: $surface;
+  text-align: center;
+}
+
+.fun-slot__placeholder {
+  color: $muted;
+  font-size: 26px;
+}
+
+/* 兽诀列表行：图标 + 名称 + 描述 */
+.book-list {
+  max-height: 620px;
+}
+
+.book-item {
+  display: flex;
+  align-items: center;
+  padding: $s-12 4px;
+  border-top: 1px solid $border;
+}
+
+.book-item:first-child {
+  border-top: none;
+}
+
+.book-item--on {
+  background: $brand-soft;
+}
+
+.book-item__icon {
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 76px;
+  height: 76px;
+  border: 2px solid $border;
+  border-radius: 12px;
+  background: $surface-muted;
+}
+
+.book-item__icon--empty {
+  border-style: dashed;
+  background: $surface;
+}
+
+.book-item__main {
+  flex: 1;
+  min-width: 0;
+  margin-left: $s-16;
+}
+
+.book-item__name {
+  overflow: hidden;
+  font-size: 26px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.book-item__desc {
+  overflow: hidden;
+  max-height: 60px;
+  margin-top: 4px;
+  color: $muted;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+/* 打书页召唤兽头部与资质 */
+.pet-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: $s-16;
+  padding: $s-20 $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.pet-head__main {
+  flex: 1;
+  min-width: 0;
+  margin-left: $s-20;
+}
+
+.pet-head__row {
+  display: flex;
+  align-items: baseline;
+}
+
+.pet-head__name {
+  font-size: 34px;
+  font-weight: 600;
+}
+
+.pet-head__type {
+  margin-left: $s-12;
+  padding: 2px 12px;
+  border: 1px solid rgba(154, 107, 47, 0.25);
+  border-radius: 999px;
+  background: $brand-soft;
+  color: $brand;
+  font-size: 20px;
+}
+
+.pet-head__sub {
+  display: block;
+  margin-top: 6px;
+  color: $muted;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.pet-head__swap {
+  flex-shrink: 0;
+  margin-left: $s-12;
+  padding: 10px 20px;
+  border: 1px solid $border;
+  border-radius: 999px;
+  background: $surface-muted;
+  color: $brand;
+  font-size: 23px;
+}
+
+.pet-stats {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -6px;
+}
+
+.pet-stats__item {
+  box-sizing: border-box;
+  width: 33.33%;
+  margin-bottom: $s-8;
+  padding: 0 6px;
+}
+
+.pet-stats__box {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: $surface-muted;
+}
+
+.pet-stats__label {
+  color: $muted;
+  font-size: 20px;
+}
+
+.pet-stats__value {
+  display: block;
+  margin-top: 2px;
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 待打兽诀面板（学习按钮所在） */
+.book-learn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: $s-16;
+  padding: $s-16 $s-20;
+  border: 1px solid rgba(154, 107, 47, 0.35);
+  border-radius: $radius;
+  background: $brand-soft;
+}
+
+.book-learn__chance {
+  color: $brand;
+  font-size: 24px;
+}
+
+.book-learn__chance-strong {
+  color: $down;
+  font-weight: 600;
+}
+
+.skill-from-tag {
+  margin-left: 4px;
+  color: $muted;
+  font-size: 18px;
+}

@@ -1,0 +1,565 @@
+@import '../../styles/theme.scss';
+
+/* 标题 + 搜索框固定在视口顶部，滚动列表时不消失 */
+.guide-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: $bg;
+  padding-bottom: $s-16;
+}
+
+/* 搜索框占位符与答题页保持一致 */
+.search__ph {
+  color: $muted;
+  font-size: 26px;
+}
+
+.guide-intro {
+  margin-top: $s-20;
+  padding: $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+  color: $muted;
+  font-size: 26px;
+  line-height: 1.8;
+}
+
+/* 入口卡片列表：点击就地展开对应列表 */
+.guide-entries {
+  display: flex;
+  flex-direction: column;
+}
+
+.dungeon-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-20 $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+}
+
+.dungeon-entry + .dungeon-entry {
+  margin-top: $s-16;
+}
+
+.dungeon-entry--open {
+  border-color: $brand-soft;
+  background: $surface;
+  box-shadow: inset 3px 0 0 $brand;
+}
+
+.dungeon-entry__title {
+  color: $text;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.dungeon-entry__sub {
+  margin-top: 6px;
+  color: $muted;
+  font-size: 22px;
+}
+
+.dungeon-entry__action {
+  flex-shrink: 0;
+  padding: 6px 20px;
+  border-radius: 999px;
+  background: $brand-soft;
+  color: $brand;
+  font-size: 22px;
+}
+
+/* 副本列表 */
+.dungeon-list {
+  margin-top: $s-20;
+}
+
+/* 折叠块小标题（神器通用规则）：轻量文字 + 细线分隔，不做色块；整行可点 */
+.dungeon-group__hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-16 $s-24;
+  border-top: 1px solid $border;
+}
+
+.dungeon-group__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+}
+
+.dungeon-group__title {
+  color: $muted;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.dungeon-group__count {
+  color: $muted;
+  font-size: 22px;
+}
+
+.dungeon-group__indicator {
+  flex-shrink: 0;
+  margin-left: $s-16;
+  color: $muted;
+  font-size: 22px;
+}
+
+.dungeon-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-20 $s-24;
+  border-top: 1px solid $border;
+}
+
+.dungeon-row:first-child {
+  border-top: none;
+}
+
+.dungeon-row__action {
+  flex-shrink: 0;
+  color: $brand;
+  font-size: 22px;
+}
+
+/* 子页面面包屑：返回按钮已移到页头标题后，这里只保留路径 */
+.guide-nav {
+  display: flex;
+  align-items: center;
+  margin-top: $s-20;
+}
+
+.guide-nav__trail {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.guide-nav__crumb {
+  display: flex;
+  align-items: center;
+}
+
+.guide-nav__sep {
+  margin: 0 8px;
+  color: $muted;
+  font-size: 22px;
+}
+
+.guide-nav__text {
+  color: $text;
+  font-size: 22px;
+}
+
+/* 可点回上一级的那一级用品牌色区分 */
+.guide-nav__crumb--link .guide-nav__text {
+  color: $brand;
+}
+
+.guide-nav__back {
+  flex-shrink: 0;
+  margin-left: $s-12;
+  padding: 8px 24px;
+  border: 1px solid $border;
+  border-radius: 999px;
+  background: $surface;
+}
+
+.guide-nav__back-text {
+  color: $brand;
+  font-size: 22px;
+}
+
+/* 类型列表：一行一个难度 / 类型，名称 + 数量，点击进入下一级任务列表 */
+.dungeon-type {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-20 $s-24;
+  border-top: 1px solid $border;
+}
+
+.dungeon-type:first-child {
+  border-top: none;
+}
+
+.dungeon-type__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+}
+
+.dungeon-type__title {
+  color: $text;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.dungeon-type__count {
+  color: $muted;
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dungeon-type__action {
+  flex-shrink: 0;
+  margin-left: $s-16;
+  color: $brand;
+  font-size: 22px;
+}
+
+/* 加载中 / 加载失败 */
+.dungeon-hint {
+  margin-top: $s-20;
+  padding: $s-40 $s-24;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  background: $surface;
+  text-align: center;
+}
+
+.dungeon-hint__text {
+  color: $muted;
+  font-size: 24px;
+  line-height: 1.8;
+}
+
+.dungeon-retry {
+  display: inline-block;
+  margin-top: $s-20;
+  padding: 12px 40px;
+  border-radius: $radius;
+  background: $brand-soft;
+  color: $brand;
+}
+
+.dungeon-retry__text {
+  color: $brand;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+/* 详情：返回列表 */
+.dungeon-back {
+  display: inline-block;
+  margin-bottom: $s-16;
+  padding: 8px $s-20;
+  border: 1px solid $border;
+  border-radius: 999px;
+  background: $surface;
+}
+
+.dungeon-back__text {
+  color: $brand;
+  font-size: 24px;
+}
+
+.dungeon-detail__hd {
+  padding: $s-24 $s-24 $s-8;
+}
+
+.dungeon-detail__name {
+  color: $text;
+  font-size: 34px;
+  font-weight: 600;
+}
+
+/* 未查到资料等提示条 */
+.dungeon-note {
+  margin: $s-12 $s-24 0;
+  padding: $s-16 $s-20;
+  border-radius: $radius;
+  background: $brand-soft;
+  color: $brand;
+  font-size: 24px;
+  line-height: 1.7;
+}
+
+.dungeon-tags {
+  display: flex;
+  flex-wrap: wrap;
+  padding: $s-16 $s-24 $s-20;
+}
+
+/* 等级 / 人数 / 入口 / 时长：一排小标签，入口较长时自动换行 */
+.dungeon-tag {
+  margin: 0 $s-12 $s-12 0;
+  padding: 6px 16px;
+  border-radius: $radius;
+  background: $surface-muted;
+  color: $muted;
+  font-size: 22px;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+/* 流程 / 产出 / 注意事项 分区 */
+.dungeon-block {
+  padding: $s-20 $s-24;
+  border-top: 1px solid $border;
+}
+
+.dungeon-block__hd {
+  margin-bottom: $s-12;
+  color: $brand;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.dungeon-step {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.dungeon-step__no {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  margin-right: $s-12;
+  border-radius: 999px;
+  background: $brand-soft;
+  color: $brand;
+  font-size: 20px;
+  line-height: 34px;
+  text-align: center;
+}
+
+.dungeon-step__text {
+  flex: 1;
+  color: $text;
+  font-size: 24px;
+  line-height: 1.7;
+}
+
+.dungeon-item {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.dungeon-item__dot {
+  flex-shrink: 0;
+  width: 20px;
+  color: $brand;
+  font-size: 24px;
+  line-height: 1.7;
+}
+
+.dungeon-item__text {
+  flex: 1;
+  color: $text;
+  font-size: 24px;
+  line-height: 1.7;
+}
+
+/* 战斗技巧：每条一段，内容较长，行高放宽保证可读 */
+.dungeon-battle {
+  display: flex;
+  margin-bottom: $s-12;
+}
+
+.dungeon-battle:last-child {
+  margin-bottom: 0;
+}
+
+.dungeon-battle__no {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  margin-right: $s-12;
+  border-radius: 999px;
+  background: $brand-soft;
+  color: $brand;
+  font-size: 20px;
+  line-height: 34px;
+  text-align: center;
+}
+
+.dungeon-battle__text {
+  flex: 1;
+  min-width: 0;
+  color: $text;
+  font-size: 24px;
+  line-height: 1.9;
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+/* 紧急任务：整条说明，比战斗技巧再松一点 */
+.dungeon-urgent {
+  padding: $s-16 $s-20;
+  border-radius: $radius;
+  background: $surface-muted;
+}
+
+.dungeon-urgent__text {
+  color: $text;
+  font-size: 24px;
+  line-height: 1.9;
+  word-break: break-word;
+}
+
+/* 答题答案：一条一组，问题在上、答案居中、补充说明以小字跟在答案下方 */
+.dungeon-qa {
+  margin-bottom: $s-16;
+}
+
+.dungeon-qa:last-child {
+  margin-bottom: 0;
+}
+
+.dungeon-qa__q {
+  display: block;
+  color: $text;
+  font-size: 24px;
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+.dungeon-qa__a {
+  display: block;
+  margin-top: 8px;
+  padding-left: $s-12;
+  border-left: 2px solid $brand-soft;
+  color: $brand;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+.dungeon-qa__note {
+  display: block;
+  margin-top: 6px;
+  color: $muted;
+  font-size: 20px;
+  line-height: 1.7;
+  word-break: break-word;
+}
+
+/* 参考来源 */
+.dungeon-source {
+  padding: $s-20 $s-24;
+  border-top: 1px solid $border;
+  background: $surface-muted;
+}
+
+.dungeon-source__label {
+  display: block;
+  margin-bottom: 6px;
+  color: $muted;
+  font-size: 20px;
+}
+
+.dungeon-source__link {
+  display: block;
+  color: $muted;
+  font-size: 20px;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+/* 神器通用规则：卡片内的第一个折叠块，不再重复画顶线 */
+.artifact-common .dungeon-group__hd {
+  border-top: none;
+}
+
+.artifact-common__body {
+  padding: 0 $s-24 $s-20;
+}
+
+.artifact-common__row {
+  margin-top: $s-12;
+}
+
+.artifact-common__label {
+  display: block;
+  margin-bottom: 6px;
+  color: $brand;
+  font-size: 22px;
+}
+
+.artifact-common__text {
+  color: $text;
+  font-size: 24px;
+  line-height: 1.7;
+}
+
+/* 挑战玩法通用规则：类型列表页顶部的折叠块，同样不重复画顶线 */
+.challenge-intro .dungeon-group__hd {
+  border-top: none;
+}
+
+.challenge-intro__body {
+  padding: 0 $s-24 $s-20;
+}
+
+.challenge-intro__row {
+  margin-top: $s-16;
+}
+
+.challenge-intro__row:first-child {
+  margin-top: 0;
+}
+
+.challenge-intro__label {
+  display: block;
+  margin-bottom: 6px;
+  color: $brand;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/* intro 是整段说明，长文本按词换行 */
+.challenge-intro__text {
+  color: $text;
+  font-size: 24px;
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+/* 详情里的类型标签：比普通小标签重一点，指明来源 */
+.dungeon-tag--type {
+  background: $brand-soft;
+  color: $brand;
+  font-weight: 500;
+}
+
+/* 搜索结果：单一列表，每行名称 + 来源标签 */
+.guide-search__hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $s-16 $s-24;
+  border-bottom: 1px solid $border;
+}
+
+.guide-search__title {
+  color: $muted;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.guide-search__count {
+  color: $muted;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.guide-search__label {
+  flex-shrink: 0;
+  margin-left: $s-16;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: $surface-muted;
+  color: $muted;
+  font-size: 20px;
+}

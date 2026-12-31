@@ -1,0 +1,9 @@
+{
+  "name": "quiz",
+  "version": "1.0.0",
+  "description": "答题题库检索、导入与纠错",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
